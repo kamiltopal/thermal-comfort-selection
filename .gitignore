@@ -1,0 +1,11 @@
+# raw data is downloaded from the official CBE repository, never committed
+raw/
+data/
+*.csv.gz
+!pilot/results/oof_predictions.csv.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+results_quick/
