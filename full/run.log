@@ -1,0 +1,232 @@
+records=65131 publications=32 buildings=610
+  rep0 R fold0 same=rf_deep Rinner=- t=52s
+  rep0 R fold1 same=rf_deep Rinner=- t=99s
+  rep0 R fold2 same=rf_deep Rinner=- t=149s
+  rep0 R fold3 same=rf_deep Rinner=- t=198s
+  rep0 R fold4 same=rf_deep Rinner=- t=245s
+  rep0 B fold0 same=lr_C1 Rinner=- t=291s
+  rep0 B fold1 same=lr_C1 Rinner=- t=337s
+  rep0 B fold2 same=lr_C0.01 Rinner=- t=387s
+  rep0 B fold3 same=hgb_d3 Rinner=- t=436s
+  rep0 B fold4 same=lr_C1 Rinner=- t=492s
+  rep0 P fold0 same=lr_C0.01 Rinner=rf_deep t=576s
+  rep0 P fold1 same=lr_C0.01 Rinner=rf_deep t=633s
+  rep0 P fold2 same=lr_C0.01 Rinner=rf_deep t=713s
+  rep0 P fold3 same=lr_C0.01 Rinner=rf_deep t=782s
+  rep0 P fold4 same=lr_C0.01 Rinner=rf_deep t=863s
+  rep1 R fold0 same=rf_deep Rinner=- t=912s
+  rep1 R fold1 same=rf_deep Rinner=- t=962s
+  rep1 R fold2 same=rf_deep Rinner=- t=1010s
+  rep1 R fold3 same=rf_deep Rinner=- t=1061s
+  rep1 R fold4 same=rf_deep Rinner=- t=1110s
+  rep1 B fold0 same=hgb_d3 Rinner=- t=1157s
+  rep1 B fold1 same=lr_C0.01 Rinner=- t=1204s
+  rep1 B fold2 same=hgb_d3 Rinner=- t=1251s
+  rep1 B fold3 same=hgb_d3 Rinner=- t=1301s
+  rep1 B fold4 same=hgb_d3 Rinner=- t=1349s
+  rep1 P fold0 same=lr_C0.01 Rinner=rf_deep t=1421s
+  rep1 P fold1 same=lr_C0.01 Rinner=rf_deep t=1495s
+  rep1 P fold2 same=rf Rinner=rf_deep t=1577s
+  rep1 P fold3 same=lr_C0.01 Rinner=rf_deep t=1637s
+  rep1 P fold4 same=rf Rinner=hgb_deep t=1726s
+  rep2 R fold0 same=rf_deep Rinner=- t=1774s
+  rep2 R fold1 same=rf_deep Rinner=- t=1824s
+  rep2 R fold2 same=rf_deep Rinner=- t=1875s
+  rep2 R fold3 same=rf_deep Rinner=- t=1923s
+  rep2 R fold4 same=rf_deep Rinner=- t=1974s
+  rep2 B fold0 same=rf Rinner=- t=2025s
+  rep2 B fold1 same=hgb_d3 Rinner=- t=2072s
+  rep2 B fold2 same=mlp Rinner=- t=2119s
+  rep2 B fold3 same=lr_C1 Rinner=- t=2166s
+  rep2 B fold4 same=rf Rinner=- t=2217s
+  rep2 P fold0 same=lr_C0.01 Rinner=rf_deep t=2295s
+  rep2 P fold1 same=hgb_d3 Rinner=rf_deep t=2356s
+  rep2 P fold2 same=rf Rinner=rf_deep t=2439s
+  rep2 P fold3 same=lr_C0.01 Rinner=rf_deep t=2518s
+  rep2 P fold4 same=lr_C0.01 Rinner=rf_deep t=2605s
+  rep3 R fold0 same=rf_deep Rinner=- t=2652s
+  rep3 R fold1 same=rf_deep Rinner=- t=2699s
+  rep3 R fold2 same=rf_deep Rinner=- t=2747s
+  rep3 R fold3 same=rf_deep Rinner=- t=2795s
+  rep3 R fold4 same=rf_deep Rinner=- t=2847s
+  rep3 B fold0 same=rf Rinner=- t=2899s
+  rep3 B fold1 same=hgb_d3 Rinner=- t=2944s
+  rep3 B fold2 same=hgb_d3 Rinner=- t=2996s
+  rep3 B fold3 same=hgb_d3 Rinner=- t=3043s
+  rep3 B fold4 same=hgb_d3 Rinner=- t=3093s
+  rep3 P fold0 same=lr_C0.01 Rinner=rf_deep t=3168s
+  rep3 P fold1 same=lr_C0.01 Rinner=rf_deep t=3246s
+  rep3 P fold2 same=lr_C0.01 Rinner=rf_deep t=3305s
+  rep3 P fold3 same=rf Rinner=rf_deep t=3398s
+  rep3 P fold4 same=rf Rinner=rf_deep t=3477s
+  rep4 R fold0 same=rf_deep Rinner=- t=3529s
+  rep4 R fold1 same=rf_deep Rinner=- t=3577s
+  rep4 R fold2 same=rf_deep Rinner=- t=3628s
+  rep4 R fold3 same=rf_deep Rinner=- t=3677s
+  rep4 R fold4 same=rf_deep Rinner=- t=3726s
+  rep4 B fold0 same=mlp Rinner=- t=3775s
+  rep4 B fold1 same=hgb_d3 Rinner=- t=3816s
+  rep4 B fold2 same=hgb_d3 Rinner=- t=3869s
+  rep4 B fold3 same=rf Rinner=- t=3919s
+  rep4 B fold4 same=hgb_d3 Rinner=- t=3970s
+  rep4 P fold0 same=mlp Rinner=rf_deep t=4056s
+  rep4 P fold1 same=lr_C0.01 Rinner=rf_deep t=4127s
+  rep4 P fold2 same=lr_C0.01 Rinner=rf_deep t=4210s
+  rep4 P fold3 same=lr_C0.01 Rinner=rf_deep t=4271s
+  rep4 P fold4 same=lr_C0.01 Rinner=rf_deep t=4367s
+         set            pred  study_macro_acc  rep_min  rep_max  pooled_acc  macro_f1  balanced_acc     n  n_studies
+        main             M_R           0.6408   0.6400   0.6420      0.6187    0.5472        0.5301 65131         32
+        main            T0_R           0.5351   0.5351   0.5351      0.4963    0.2211        0.3333 65131         32
+        main            T1_R           0.5458   0.5457   0.5459      0.5192    0.3660        0.3961 65131         32
+        main cand_lr_C0.01_R           0.6116   0.6113   0.6121      0.5848    0.4920        0.4817 65131         32
+        main    cand_lr_C1_R           0.6140   0.6137   0.6142      0.5855    0.4954        0.4843 65131         32
+        main   cand_hgb_d3_R           0.6303   0.6287   0.6319      0.6026    0.5231        0.5089 65131         32
+        main cand_hgb_deep_R           0.6346   0.6327   0.6356      0.6109    0.5405        0.5247 65131         32
+        main       cand_rf_R           0.6328   0.6319   0.6347      0.6096    0.5244        0.5109 65131         32
+        main  cand_rf_deep_R           0.6408   0.6400   0.6420      0.6187    0.5472        0.5301 65131         32
+        main       cand_et_R           0.6176   0.6168   0.6184      0.5897    0.4781        0.4756 65131         32
+        main      cand_mlp_R           0.6278   0.6254   0.6308      0.6024    0.5250        0.5106 65131         32
+        main             M_B           0.6061   0.6025   0.6097      0.5713    0.4859        0.4768 65131         32
+        main            T0_B           0.5351   0.5351   0.5351      0.4963    0.2211        0.3333 65131         32
+        main            T1_B           0.5423   0.5284   0.5458      0.5158    0.3605        0.3914 65131         32
+        main cand_lr_C0.01_B           0.6038   0.6025   0.6054      0.5742    0.4795        0.4713 65131         32
+        main    cand_lr_C1_B           0.6044   0.6032   0.6063      0.5725    0.4827        0.4735 65131         32
+        main   cand_hgb_d3_B           0.6074   0.6053   0.6103      0.5733    0.4914        0.4818 65131         32
+        main cand_hgb_deep_B           0.6041   0.6020   0.6063      0.5668    0.4871        0.4779 65131         32
+        main       cand_rf_B           0.6074   0.6053   0.6102      0.5723    0.4666        0.4643 65131         32
+        main  cand_rf_deep_B           0.6047   0.6007   0.6090      0.5692    0.4783        0.4718 65131         32
+        main       cand_et_B           0.5944   0.5929   0.5960      0.5591    0.4126        0.4311 65131         32
+        main      cand_mlp_B           0.6006   0.5963   0.6058      0.5668    0.4932        0.4824 65131         32
+        main             M_P           0.5910   0.5785   0.5987      0.5498    0.4552        0.4496 65131         32
+        main            T0_P           0.5351   0.5351   0.5351      0.4963    0.2211        0.3333 65131         32
+        main            T1_P           0.5427   0.5341   0.5448      0.5150    0.3508        0.3872 65131         32
+        main cand_lr_C0.01_P           0.5948   0.5898   0.5972      0.5551    0.4611        0.4543 65131         32
+        main    cand_lr_C1_P           0.5847   0.5733   0.5927      0.5396    0.4693        0.4617 65131         32
+        main   cand_hgb_d3_P           0.5915   0.5890   0.5960      0.5465    0.4563        0.4494 65131         32
+        main cand_hgb_deep_P           0.5842   0.5802   0.5895      0.5400    0.4520        0.4455 65131         32
+        main       cand_rf_P           0.5921   0.5853   0.5962      0.5442    0.4141        0.4231 65131         32
+        main  cand_rf_deep_P           0.5888   0.5873   0.5904      0.5450    0.4282        0.4309 65131         32
+        main       cand_et_P           0.5813   0.5767   0.5876      0.5419    0.3979        0.4150 65131         32
+        main      cand_mlp_P           0.5819   0.5764   0.5861      0.5373    0.4567        0.4479 65131         32
+        main        M_Rsel_P           0.5889   0.5873   0.5904      0.5448    0.4282        0.4308 65131         32
+excl_Oseland             M_R           0.6438   0.6429   0.6450      0.6443    0.5592        0.5385 47444         31
+excl_Oseland            T0_R           0.5381   0.5381   0.5381      0.5166    0.2271        0.3333 47444         31
+excl_Oseland            T1_R           0.5483   0.5482   0.5485      0.5388    0.3799        0.4017 47444         31
+excl_Oseland cand_lr_C0.01_R           0.6148   0.6145   0.6153      0.6118    0.5185        0.5002 47444         31
+excl_Oseland    cand_lr_C1_R           0.6173   0.6170   0.6175      0.6130    0.5216        0.5028 47444         31
+excl_Oseland   cand_hgb_d3_R           0.6337   0.6321   0.6354      0.6318    0.5425        0.5232 47444         31
+excl_Oseland cand_hgb_deep_R           0.6377   0.6357   0.6388      0.6386    0.5569        0.5366 47444         31
+excl_Oseland       cand_rf_R           0.6360   0.6350   0.6379      0.6372    0.5452        0.5264 47444         31
+excl_Oseland  cand_rf_deep_R           0.6438   0.6429   0.6450      0.6443    0.5592        0.5385 47444         31
+excl_Oseland       cand_et_R           0.6212   0.6204   0.6220      0.6209    0.5198        0.5032 47444         31
+excl_Oseland      cand_mlp_R           0.6312   0.6288   0.6343      0.6321    0.5437        0.5242 47444         31
+excl_Oseland             M_B           0.6097   0.6059   0.6135      0.5999    0.5068        0.4923 47444         31
+excl_Oseland            T0_B           0.5381   0.5381   0.5381      0.5166    0.2271        0.3333 47444         31
+excl_Oseland            T1_B           0.5449   0.5310   0.5483      0.5355    0.3746        0.3970 47444         31
+excl_Oseland cand_lr_C0.01_B           0.6070   0.6057   0.6087      0.6009    0.5056        0.4893 47444         31
+excl_Oseland    cand_lr_C1_B           0.6077   0.6064   0.6096      0.5987    0.5072        0.4908 47444         31
+excl_Oseland   cand_hgb_d3_B           0.6110   0.6088   0.6139      0.6022    0.5099        0.4955 47444         31
+excl_Oseland cand_hgb_deep_B           0.6078   0.6057   0.6101      0.5956    0.5013        0.4887 47444         31
+excl_Oseland       cand_rf_B           0.6109   0.6089   0.6138      0.6006    0.4854        0.4780 47444         31
+excl_Oseland  cand_rf_deep_B           0.6084   0.6045   0.6128      0.5987    0.4917        0.4822 47444         31
+excl_Oseland       cand_et_B           0.5979   0.5965   0.5992      0.5865    0.4308        0.4419 47444         31
+excl_Oseland      cand_mlp_B           0.6041   0.5995   0.6094      0.5950    0.5120        0.4966 47444         31
+excl_Oseland             M_P           0.5949   0.5815   0.6025      0.5800    0.4944        0.4796 47444         31
+excl_Oseland            T0_P           0.5381   0.5381   0.5381      0.5166    0.2271        0.3333 47444         31
+excl_Oseland            T1_P           0.5453   0.5371   0.5473      0.5348    0.3632        0.3926 47444         31
+excl_Oseland cand_lr_C0.01_P           0.5986   0.5942   0.6010      0.5842    0.4977        0.4819 47444         31
+excl_Oseland    cand_lr_C1_P           0.5884   0.5771   0.5972      0.5664    0.4915        0.4766 47444         31
+excl_Oseland   cand_hgb_d3_P           0.5959   0.5934   0.6003      0.5803    0.5018        0.4849 47444         31
+excl_Oseland cand_hgb_deep_P           0.5885   0.5847   0.5940      0.5728    0.4943        0.4800 47444         31
+excl_Oseland       cand_rf_P           0.5965   0.5897   0.6008      0.5775    0.4628        0.4560 47444         31
+excl_Oseland  cand_rf_deep_P           0.5931   0.5916   0.5944      0.5782    0.4783        0.4666 47444         31
+excl_Oseland       cand_et_P           0.5847   0.5796   0.5911      0.5665    0.4034        0.4206 47444         31
+excl_Oseland      cand_mlp_P           0.5857   0.5799   0.5901      0.5652    0.5045        0.4904 47444         31
+excl_Oseland        M_Rsel_P           0.5932   0.5917   0.5944      0.5780    0.4783        0.4666 47444         31
+  pmv_subset             M_P           0.5855   0.5805   0.5919      0.5295    0.3846        0.3996 38496         21
+  pmv_subset            T0_P           0.5895   0.5895   0.5895      0.5154    0.2267        0.3333 38496         21
+  pmv_subset            T1_P           0.5291   0.5251   0.5301      0.5065    0.3266        0.3691 38496         21
+  pmv_subset              T2           0.4219   0.4219   0.4219      0.4433    0.3963        0.4015 38496         21
+         set         comparison  diff_pp  ci_lo_pp  ci_hi_pp  rep_min_pp  rep_max_pp  share_studies_better  n_studies
+        main      H1: M(R)-M(P)     4.99      3.43      6.72        4.19        6.24                  0.91         32
+        main          M(R)-M(B)     3.47      2.19      4.96        3.23        3.84                  0.88         32
+        main          M(B)-M(P)     1.52      0.39      2.57        0.73        2.40                  0.69         32
+        main     H2: M(P)-T0(P)     5.58      2.32      9.51        4.34        6.36                  0.66         32
+        main         M(P)-T1(P)     4.83      1.85      8.82        3.37        6.17                  0.69         32
+        main        T1(P)-T0(P)     0.76     -3.76      4.69       -0.10        0.97                  0.38         32
+        main H3: M(P)-M_Rsel(P)     0.20     -0.62      1.12       -1.15        1.08                  0.53         32
+        main   H4 lr_C0.01: R-P     1.68      0.85      2.62        1.41        2.16                  0.75         32
+        main      H4 lr_C1: R-P     2.93      1.66      4.42        2.14        4.08                  0.72         32
+        main     H4 hgb_d3: R-P     3.88      2.60      5.37        3.45        4.28                  0.88         32
+        main   H4 hgb_deep: R-P     5.03      3.50      6.78        4.54        5.54                  0.94         32
+        main         H4 rf: R-P     4.08      2.48      5.89        3.85        4.72                  0.88         32
+        main    H4 rf_deep: R-P     5.20      3.50      7.16        5.05        5.48                  0.94         32
+        main         H4 et: R-P     3.63      1.96      5.54        2.92        4.17                  0.62         32
+        main        H4 mlp: R-P     4.59      3.04      6.37        4.08        5.43                  0.81         32
+excl_Oseland      H1: M(R)-M(P)     4.89      3.26      6.75        4.10        6.22                  0.90         31
+excl_Oseland          M(R)-M(B)     3.40      2.03      5.04        3.15        3.78                  0.87         31
+excl_Oseland          M(B)-M(P)     1.48      0.35      2.61        0.67        2.45                  0.68         31
+excl_Oseland     H2: M(P)-T0(P)     5.68      2.26      9.77        4.34        6.44                  0.65         31
+excl_Oseland         M(P)-T1(P)     4.96      1.77      8.91        3.41        6.26                  0.68         31
+excl_Oseland        T1(P)-T0(P)     0.72     -3.99      4.85       -0.10        0.92                  0.35         31
+excl_Oseland H3: M(P)-M_Rsel(P)     0.17     -0.70      1.08       -1.29        1.04                  0.52         31
+excl_Oseland   H4 lr_C0.01: R-P     1.62      0.76      2.60        1.35        2.04                  0.74         31
+excl_Oseland      H4 lr_C1: R-P     2.89      1.54      4.48        2.02        4.02                  0.71         31
+excl_Oseland     H4 hgb_d3: R-P     3.79      2.46      5.26        3.36        4.20                  0.87         31
+excl_Oseland   H4 hgb_deep: R-P     4.92      3.33      6.72        4.41        5.40                  0.94         31
+excl_Oseland         H4 rf: R-P     3.95      2.31      5.79        3.71        4.59                  0.87         31
+excl_Oseland    H4 rf_deep: R-P     5.07      3.27      7.04        4.93        5.34                  0.94         31
+excl_Oseland         H4 et: R-P     3.65      1.85      5.69        2.93        4.24                  0.61         31
+excl_Oseland        H4 mlp: R-P     4.55      2.86      6.50        4.01        5.44                  0.81         31
+  pmv_subset     H2: M(P)-T0(P)    -0.40     -4.20      2.23       -0.90        0.24                  0.57         21
+  pmv_subset         M(P)-T1(P)     5.64      0.88     11.59        5.04        6.29                  0.62         21
+  pmv_subset        T1(P)-T0(P)    -6.04    -13.15     -0.29       -6.44       -5.94                  0.19         21
+  pmv_subset            M(P)-T2    16.36     11.18     21.70       15.86       17.00                  0.95         21
+  pmv_subset           T0(P)-T2    16.76     12.04     21.93       16.76       16.76                  1.00         21
+ rep  spearman_R_vs_P
+   0        -0.190476
+   1        -0.238095
+   2        -0.309524
+   3         0.500000
+   4         0.261905
+{
+  "H1_optimism_gap": {
+    "diff_pp": 4.99,
+    "ci_pp": [
+      3.43,
+      6.72
+    ],
+    "rep_range_pp": [
+      4.19,
+      6.24
+    ],
+    "pass": true
+  },
+  "H2_skill_over_T0": {
+    "diff_pp": 5.58,
+    "ci_pp": [
+      2.32,
+      9.51
+    ],
+    "rep_range_pp": [
+      4.34,
+      6.36
+    ],
+    "pass": true
+  },
+  "H3_selection_regret": {
+    "diff_pp": 0.2,
+    "ci_pp": [
+      -0.62,
+      1.12
+    ],
+    "rep_range_pp": [
+      -1.15,
+      1.08
+    ],
+    "pass": false
+  },
+  "records": 65131,
+  "reps": 5,
+  "runtime_s": 4375
+}

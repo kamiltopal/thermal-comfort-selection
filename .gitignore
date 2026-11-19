@@ -10,3 +10,4 @@ __pycache__/
 venv/
 .idea/
 results_quick/
+!full/results/oof_predictions.csv.gz

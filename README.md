@@ -7,7 +7,8 @@ best matches occupants' observed thermal preference? Data: ASHRAE Global Thermal
 |---|---|
 | `inventory/` | Data inventory: paired TSV–preference coverage, study regimes, heterogeneity |
 | `pilot/` | Nested, publication-grouped pilot (exploratory; pre-registration, code, results) |
-| `generalization/` | Pre-registered source hold-out experiment for thermal preference |
+| `generalization/` | Pre-registered source hold-out experiment for thermal preference (v1, single seed) |
+| `full/` | Pre-registered full experiment v2: 5 repeats, 8 candidate models, selection regret (H3) |
 
 Raw data is not stored here. Scripts download it from the official repository:
 https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II
@@ -20,3 +21,5 @@ python pilot/pilot.py --measurements raw/db_measurements_v2.1.0.csv.gz --metadat
 
 Status: pilot (exploratory) G1 not supported. Pre-registered source hold-out experiment: HA, HB, HC all passed
 (see `generalization/RESULTS.md`). Run: `python generalization/run.py --measurements ... --metadata ... --out generalization/results`.
+Full experiment v2 (`full/RESULTS.md`): H1 optimism gap +4.99 pp and H2 skill over always-"no change" +5.58 pp passed;
+H3 selection regret +0.20 pp did not pass. Run: `python full/run.py --measurements ... --metadata ... --out full/results`.
