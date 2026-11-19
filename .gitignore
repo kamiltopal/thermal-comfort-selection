@@ -11,3 +11,4 @@ venv/
 .idea/
 results_quick/
 !full/results/oof_predictions.csv.gz
+!sensitivity/results/oof_predictions.csv.gz

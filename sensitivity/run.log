@@ -1,0 +1,45 @@
+records=65131 publications=32 contributors=26
+  rep0 C fold0 selected=lr_C0.01 t=24s
+  rep0 C fold1 selected=lr_C1 t=61s
+  rep0 C fold2 selected=rf t=99s
+  rep0 C fold3 selected=lr_C0.01 t=131s
+  rep0 C fold4 selected=lr_C0.01 t=168s
+  rep1 C fold0 selected=lr_C0.01 t=194s
+  rep1 C fold1 selected=lr_C0.01 t=230s
+  rep1 C fold2 selected=lr_C1 t=265s
+  rep1 C fold3 selected=lr_C0.01 t=290s
+  rep1 C fold4 selected=lr_C0.01 t=328s
+  rep2 C fold0 selected=lr_C0.01 t=364s
+  rep2 C fold1 selected=rf t=402s
+  rep2 C fold2 selected=lr_C0.01 t=437s
+  rep2 C fold3 selected=rf t=475s
+  rep2 C fold4 selected=lr_C0.01 t=495s
+  rep3 C fold0 selected=lr_C0.01 t=529s
+  rep3 C fold1 selected=lr_C0.01 t=562s
+  rep3 C fold2 selected=rf t=588s
+  rep3 C fold3 selected=rf t=627s
+  rep3 C fold4 selected=lr_C0.01 t=662s
+  rep4 C fold0 selected=lr_C0.01 t=693s
+  rep4 C fold1 selected=rf_deep t=732s
+  rep4 C fold2 selected=lr_C0.01 t=766s
+  rep4 C fold3 selected=rf t=800s
+  rep4 C fold4 selected=hgb_deep t=829s
+pred  study_macro_acc  rep_min  rep_max  pooled_acc
+ M_C           0.5952   0.5906   0.5995      0.5554
+T0_C           0.5351   0.5351   0.5351      0.4963
+T1_C           0.5438   0.5431   0.5448      0.5156
+ M_R           0.6408   0.6400   0.6420      0.6187
+ M_P           0.5910   0.5785   0.5987      0.5498
+T0_P           0.5351   0.5351   0.5351      0.4963
+ comparison  diff_pp  ci_lo_pp  ci_hi_pp  rep_min_pp  rep_max_pp  share_studies_better  n_studies
+  M(R)-M(C)     4.56      3.02      6.31        4.10        5.02                  0.84         32
+  M(P)-M(C)    -0.43     -1.10      0.21       -1.22       -0.08                  0.41         32
+ M(C)-T0(C)     6.01      2.88      9.62        5.55        6.44                  0.72         32
+ M(C)-T1(C)     5.15      2.10      9.16        4.58        5.47                  0.69         32
+T1(C)-T0(C)     0.87     -3.69      4.83        0.80        0.97                  0.38         32
+selected
+lr_C0.01    15
+rf           6
+lr_C1        2
+rf_deep      1
+hgb_deep     1
