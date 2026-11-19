@@ -1,0 +1,5 @@
+﻿cooling_type,records,valid_tsv,valid_preference,paired,paired_ta_rh,paired_full_six,buildings,paired_pct
+naturally ventilated,46430,43510,37817,35190,32450,21415,324,75.79
+air conditioned,32588,28953,29719,26470,26317,18071,229,81.23
+mixed mode,28489,25302,17352,16695,16688,4837,188,58.6
+[MISSING],1526,1402,1103,980,980,460,68,64.22

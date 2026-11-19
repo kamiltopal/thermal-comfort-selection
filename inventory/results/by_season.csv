@@ -1,0 +1,8 @@
+﻿season,records,valid_tsv,valid_preference,paired,paired_ta_rh,paired_full_six,buildings,paired_pct
+summer,50278,44840,37273,33970,32373,21182,376,67.56
+winter,40058,36915,33987,31634,30383,18695,321,78.97
+hot/wet,8666,8027,7436,6913,6913,3235,92,79.77
+cool/dry,8062,7538,7052,6575,6523,1582,155,81.56
+spring,917,853,199,199,199,45,10,21.7
+autumn,967,909,44,44,44,44,8,4.55
+[MISSING],85,85,0,0,0,0,1,0.0

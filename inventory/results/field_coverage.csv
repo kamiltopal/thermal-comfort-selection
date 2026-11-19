@@ -1,0 +1,13 @@
+﻿field,present_in_file,all_nonmissing,paired_nonmissing,paired_nonmissing_pct
+ta,True,109033,79335,100.0
+tr,True,71043,51602,65.04
+rh,True,102234,76435,96.34
+vel,True,93515,71966,90.71
+met,True,94346,73417,92.54
+clo,True,102085,76762,96.76
+top,True,42157,27980,35.27
+t_out,True,69307,45540,57.4
+t_out_isd,True,65834,43187,54.44
+t_mot_isd,True,64505,42301,53.32
+timestamp,True,79361,54011,68.08
+subject_id,True,42934,36072,45.47
