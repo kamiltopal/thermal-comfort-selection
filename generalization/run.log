@@ -1,0 +1,135 @@
+records=65131 publications=32 buildings=610
+[main] scheme R
+  [R fold 0] selected=hgb_deep
+  [R fold 1] selected=hgb_deep
+  [R fold 2] selected=hgb_deep
+  [R fold 3] selected=hgb_deep
+  [R fold 4] selected=hgb_deep
+[main] scheme B
+  [B fold 0] selected=lr_C0.01
+  [B fold 1] selected=hgb_d3
+  [B fold 2] selected=hgb_d3
+  [B fold 3] selected=lr_C0.01
+  [B fold 4] selected=hgb_d3
+[main] scheme P
+  [P fold 0] selected=hgb_d3
+  [P fold 1] selected=hgb_d3
+  [P fold 2] selected=lr_C0.01
+  [P fold 3] selected=lr_C0.01
+  [P fold 4] selected=lr_C0.01
+non-inferred subset: records=33882 publications=16
+[noninferred] scheme R
+  [R fold 0] selected=hgb_deep
+  [R fold 1] selected=hgb_deep
+  [R fold 2] selected=hgb_deep
+  [R fold 3] selected=hgb_deep
+  [R fold 4] selected=hgb_deep
+[noninferred] scheme B
+  [B fold 0] selected=lr_C1
+  [B fold 1] selected=hgb_d3
+  [B fold 2] selected=lr_C0.01
+  [B fold 3] selected=hgb_d3
+  [B fold 4] selected=hgb_d3
+[noninferred] scheme P
+  [P fold 0] selected=lr_C0.01
+  [P fold 1] selected=lr_C0.01
+  [P fold 2] selected=lr_C0.01
+  [P fold 3] selected=lr_C0.01
+  [P fold 4] selected=lr_C1
+            set                  pred  study_macro_acc  pooled_acc  macro_f1  balanced_acc  building_macro_acc     n
+           main                   M_R           0.6351      0.6105    0.5397        0.5240              0.6235 65131
+           main                  T0_R           0.5351      0.4963    0.2211        0.3333              0.5312 65131
+           main                  T1_R           0.5457      0.5192    0.3660        0.3960              0.5500 65131
+           main                   M_B           0.6096      0.5757    0.4915        0.4814              0.6030 65131
+           main                  T0_B           0.5351      0.4963    0.2211        0.3333              0.5312 65131
+           main                  T1_B           0.5458      0.5192    0.3659        0.3960              0.5501 65131
+           main                   M_P           0.5877      0.5497    0.4355        0.4378              0.5751 65131
+           main                  T0_P           0.5351      0.4963    0.2211        0.3333              0.5312 65131
+           main                  T1_P           0.5448      0.5182    0.3576        0.3925              0.5492 65131
+           main CEILING_true_tsv_sign           0.6536      0.7310    0.7204        0.7513              0.6956 65131
+   excl_Oseland                   M_R           0.6383      0.6379    0.5565        0.5363              0.6286 47444
+   excl_Oseland                  T0_R           0.5381      0.5166    0.2271        0.3333              0.5369 47444
+   excl_Oseland                  T1_R           0.5483      0.5388    0.3799        0.4017              0.5548 47444
+   excl_Oseland                   M_B           0.6132      0.6049    0.5099        0.4952              0.6091 47444
+   excl_Oseland                  T0_B           0.5381      0.5166    0.2271        0.3333              0.5369 47444
+   excl_Oseland                  T1_B           0.5483      0.5388    0.3798        0.4016              0.5549 47444
+   excl_Oseland                   M_P           0.5915      0.5789    0.4862        0.4743              0.5814 47444
+   excl_Oseland                  T0_P           0.5381      0.5166    0.2271        0.3333              0.5369 47444
+   excl_Oseland                  T1_P           0.5473      0.5374    0.3667        0.3958              0.5539 47444
+   excl_Oseland CEILING_true_tsv_sign           0.6478      0.6929    0.6725        0.7121              0.6872 47444
+     pmv_subset                   M_P           0.5828      0.5276    0.3720        0.3913              0.5680 38496
+     pmv_subset                  T0_P           0.5895      0.5154    0.2267        0.3333              0.5601 38496
+     pmv_subset                  T1_P           0.5301      0.5093    0.3383        0.3766              0.5481 38496
+     pmv_subset                    T2           0.4219      0.4433    0.3963        0.4015              0.4428 38496
+noninferred_ids                   M_R           0.6317      0.5928    0.5444        0.5292              0.6192 33882
+noninferred_ids                  T0_R           0.5474      0.4708    0.2134        0.3333              0.5317 33882
+noninferred_ids                  T1_R           0.5400      0.4921    0.3661        0.3995              0.5446 33882
+noninferred_ids                   M_B           0.5984      0.5439    0.4790        0.4718              0.5930 33882
+noninferred_ids                  T0_B           0.5474      0.4708    0.2134        0.3333              0.5317 33882
+noninferred_ids                  T1_B           0.5400      0.4921    0.3661        0.3995              0.5446 33882
+noninferred_ids                   M_P           0.5992      0.5314    0.4228        0.4324              0.5855 33882
+noninferred_ids                  T0_P           0.5474      0.4708    0.2134        0.3333              0.5317 33882
+noninferred_ids                  T1_P           0.5331      0.4698    0.2795        0.3475              0.5395 33882
+noninferred_ids CEILING_true_tsv_sign           0.6424      0.7727    0.7713        0.7945              0.6818 33882
+            set     comparison             metric   diff   ci_lo  ci_hi  n_studies
+           main  HA: M(R)-M(P) study_macro_acc_pp  4.743   2.896  6.806         32
+           main      M(R)-M(B) study_macro_acc_pp  2.555   1.435  3.810         32
+           main      M(B)-M(P) study_macro_acc_pp  2.188   1.007  3.564         32
+           main HB: M(P)-T1(P) study_macro_acc_pp  4.291   1.293  8.149         32
+           main     M(P)-T0(P) study_macro_acc_pp  5.261   2.162  8.567         32
+           main    T1(P)-T0(P) study_macro_acc_pp  0.970  -3.623  4.969         32
+           main     M(R)-T1(R) study_macro_acc_pp  8.942   5.521 13.031         32
+           main HC: M(P)-T1(P)           macro_f1  0.078   0.012  0.154         32
+           main      M(R)-M(P)           macro_f1  0.104   0.049  0.151         32
+   excl_Oseland  HA: M(R)-M(P) study_macro_acc_pp  4.684   2.724  6.858         31
+   excl_Oseland      M(R)-M(B) study_macro_acc_pp  2.509   1.282  3.796         31
+   excl_Oseland      M(B)-M(P) study_macro_acc_pp  2.175   0.887  3.547         31
+   excl_Oseland HB: M(P)-T1(P) study_macro_acc_pp  4.414   1.262  8.279         31
+   excl_Oseland     M(P)-T0(P) study_macro_acc_pp  5.335   2.115  8.967         31
+   excl_Oseland    T1(P)-T0(P) study_macro_acc_pp  0.921  -3.811  5.122         31
+   excl_Oseland     M(R)-T1(R) study_macro_acc_pp  9.003   5.264 13.279         31
+   excl_Oseland HC: M(P)-T1(P)           macro_f1  0.120   0.055  0.170         31
+   excl_Oseland      M(R)-M(P)           macro_f1  0.070   0.039  0.098         31
+     pmv_subset HB: M(P)-T1(P) study_macro_acc_pp  5.276   0.286 11.505         21
+     pmv_subset     M(P)-T0(P) study_macro_acc_pp -0.663  -4.873  2.422         21
+     pmv_subset    T1(P)-T0(P) study_macro_acc_pp -5.940 -13.067 -0.163         21
+     pmv_subset HC: M(P)-T1(P)           macro_f1  0.034  -0.027  0.143         21
+     pmv_subset        M(P)-T2 study_macro_acc_pp 16.096  10.455 21.652         21
+     pmv_subset       T1(P)-T2 study_macro_acc_pp 10.819   3.150 18.179         21
+noninferred_ids  HA: M(R)-M(P) study_macro_acc_pp  3.252   1.071  6.381         16
+noninferred_ids      M(R)-M(B) study_macro_acc_pp  3.333   1.241  5.861         16
+noninferred_ids      M(B)-M(P) study_macro_acc_pp -0.081  -2.057  1.561         16
+noninferred_ids HB: M(P)-T1(P) study_macro_acc_pp  6.609   2.073 13.689         16
+noninferred_ids     M(P)-T0(P) study_macro_acc_pp  5.184   1.694  9.262         16
+noninferred_ids    T1(P)-T0(P) study_macro_acc_pp -1.425  -9.258  3.679         16
+noninferred_ids     M(R)-T1(R) study_macro_acc_pp  9.179   3.951 16.296         16
+noninferred_ids HC: M(P)-T1(P)           macro_f1  0.143   0.039  0.298         16
+noninferred_ids      M(R)-M(P)           macro_f1  0.122   0.037  0.195         16
+{
+  "HA_optimism_gap_pp": {
+    "diff": 4.743,
+    "ci": [
+      2.896,
+      6.806
+    ],
+    "pass": true
+  },
+  "HB_skill_over_T1_pp": {
+    "diff": 4.291,
+    "ci": [
+      1.293,
+      8.149
+    ],
+    "pass": true
+  },
+  "HC_skill_over_T1_macroF1": {
+    "diff": 0.078,
+    "ci": [
+      0.012,
+      0.154
+    ],
+    "pass": true
+  },
+  "records": 65131,
+  "runtime_s": 282
+}

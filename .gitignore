@@ -3,6 +3,7 @@ raw/
 data/
 *.csv.gz
 !pilot/results/oof_predictions.csv.gz
+!generalization/results/oof_predictions.csv.gz
 __pycache__/
 *.pyc
 .venv/

@@ -1,0 +1,28 @@
+{
+  "HA_optimism_gap_pp": {
+    "diff": 4.743,
+    "ci": [
+      2.896,
+      6.806
+    ],
+    "pass": true
+  },
+  "HB_skill_over_T1_pp": {
+    "diff": 4.291,
+    "ci": [
+      1.293,
+      8.149
+    ],
+    "pass": true
+  },
+  "HC_skill_over_T1_macroF1": {
+    "diff": 0.078,
+    "ci": [
+      0.012,
+      0.154
+    ],
+    "pass": true
+  },
+  "records": 65131,
+  "runtime_s": 282
+}
