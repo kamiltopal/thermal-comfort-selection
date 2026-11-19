@@ -1,0 +1,6 @@
+fold,S1_S2_m_qwk,S3_m_pref,S4_bridge,S5_direct,S6_multitask,kendall_tau_qwk_vs_pref
+0,reg_hgb_deep,fh_lr_C0.01,fh_lr_C1,lr_C0.01,mt_h64_wd1e-3,-0.15555555555555553
+1,fh_lr_C1,fh_lr_C0.01,fh_lr_C1,hgb_d3,mt_h64_wd1e-3,-0.06666666666666667
+2,fh_lr_C1,lr_C0.01,lr_C0.01,lr_C0.01,mt_h64_wd1e-3,-0.022222222222222223
+3,fh_lr_C1,reg_hgb_d3,fh_lr_C1,lr_C0.01,mt_h64_wd1e-3,-0.1111111111111111
+4,reg_hgb_deep,fh_lr_C0.01,fh_lr_C0.01,lr_C0.01,mt_h64_wd1e-3,-0.19999999999999998
