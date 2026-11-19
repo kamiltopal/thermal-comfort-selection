@@ -1,0 +1,32 @@
+﻿group,neither,paired,preference_only,tsv_only
+cold semi-arid,0,0,0,242
+continental subarctic,0,869,0,0
+cool-summer mediterranean,3,521,880,2
+desert (hot arid),0,2011,0,0
+hot arid,1,599,628,1
+hot desert,0,1241,0,842
+hot semi-arid,3,8044,200,395
+hot-summer mediterranean,31,21238,119,334
+humid midlatitude,32,1832,7,73
+humid subtropical,332,6250,1110,7565
+mediterranean,0,3834,739,11
+monsoon-influenced hot-summer humid continental,3,1233,0,2503
+monsoon-influenced humid subtropical,0,1545,44,197
+monsoon-influenced temperate oceanic,0,460,0,0
+semi arid high altitude,0,1072,0,0
+semi arid midlatitude,0,1058,0,8
+subtropical highland,0,1396,10,0
+subtropical hot and dry,0,0,0,41
+temperate,0,452,0,1308
+temperate oceanic,1,4219,114,88
+temperature marine,4,558,503,0
+tropical,42,1484,1,67
+tropical dry savanna,0,0,0,152
+tropical monsoon,23,2074,0,4
+tropical rainforest,9,1034,0,307
+tropical savanna,5,4691,2280,4
+tropical wet savanna,63,7379,21,920
+warm-summer mediterranean,2483,3287,0,3
+warm-summer humid continental,39,0,0,2951
+west coast marine,20,954,0,516
+wet equatorial,116,0,0,1298

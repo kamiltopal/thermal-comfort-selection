@@ -1,0 +1,58 @@
+records=65131 publications=32
+[fold 0] train=53900 test=11231 t=0s
+  selected: QWK=reg_hgb_deep pref=fh_lr_C0.01 bridge=fh_lr_C1 direct=lr_C0.01 mt=mt_h64_wd1e-3
+[fold 1] train=34540 test=30591 t=65s
+  selected: QWK=fh_lr_C1 pref=fh_lr_C0.01 bridge=fh_lr_C1 direct=hgb_d3 mt=mt_h64_wd1e-3
+[fold 2] train=53273 test=11858 t=114s
+  selected: QWK=fh_lr_C1 pref=lr_C0.01 bridge=lr_C0.01 direct=lr_C0.01 mt=mt_h64_wd1e-3
+[fold 3] train=61535 test=3596 t=187s
+  selected: QWK=fh_lr_C1 pref=reg_hgb_d3 bridge=fh_lr_C1 direct=lr_C0.01 mt=mt_h64_wd1e-3
+[fold 4] train=57276 test=7855 t=266s
+  selected: QWK=reg_hgb_deep pref=fh_lr_C0.01 bridge=fh_lr_C0.01 direct=lr_C0.01 mt=mt_h64_wd1e-3
+strategy  study_macro_acc  pooled_acc  macro_f1
+      S1           0.5553      0.5188    0.4234
+      S2           0.5406      0.4958    0.4434
+      S3           0.5714      0.5361    0.4015
+      S4           0.5882      0.5506    0.4093
+      S5           0.5886      0.5507    0.4403
+      S6           0.5926      0.5513    0.4365
+ model    qwk    mae    acc
+S1_tsv 0.2689 0.8412 0.3963
+S3_tsv 0.2230 0.8034 0.4244
+comparison        scope  n_studies  diff_pp  ci_lo_pp  ci_hi_pp  share_studies_better  share_studies_worse
+ G1: S3-S1          all         32     1.61     -0.03      3.60                  0.44                 0.47
+ G1: S3-S1 excl_Oseland         31     1.68     -0.09      3.72                  0.45                 0.45
+ G2: S5-S1          all         32     3.33      1.18      5.61                  0.69                 0.19
+ G2: S5-S1 excl_Oseland         31     3.41      1.24      5.68                  0.68                 0.19
+     S2-S1          all         32    -1.48     -3.20     -0.08                  0.25                 0.31
+     S2-S1 excl_Oseland         31    -1.53     -3.13     -0.02                  0.23                 0.32
+     S4-S1          all         32     3.28      1.45      5.40                  0.62                 0.16
+     S4-S1 excl_Oseland         31     3.40      1.56      5.55                  0.65                 0.13
+     S6-S1          all         32     3.73      1.59      6.14                  0.66                 0.25
+     S6-S1 excl_Oseland         31     3.89      1.72      6.25                  0.68                 0.23
+     S5-S3          all         32     1.72      0.18      3.26                  0.56                 0.31
+     S5-S3 excl_Oseland         31     1.73      0.18      3.39                  0.55                 0.32
+     S6-S5          all         32     0.40     -0.34      1.17                  0.44                 0.41
+     S6-S5 excl_Oseland         31     0.48     -0.28      1.31                  0.45                 0.39
+{
+  "G1_selection_regret": {
+    "diff_pp": 1.61,
+    "ci_pp": [
+      -0.03,
+      3.6
+    ],
+    "pass": false
+  },
+  "G2_tsv_route_cost": {
+    "diff_pp": 3.33,
+    "ci_pp": [
+      1.18,
+      5.61
+    ],
+    "pass": true
+  },
+  "n_records": 65131,
+  "n_studies_macro": 32,
+  "runtime_s": 336,
+  "quick": false
+}

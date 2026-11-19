@@ -1,0 +1,22 @@
+{
+  "G1_selection_regret": {
+    "diff_pp": 1.61,
+    "ci_pp": [
+      -0.03,
+      3.6
+    ],
+    "pass": false
+  },
+  "G2_tsv_route_cost": {
+    "diff_pp": 3.33,
+    "ci_pp": [
+      1.18,
+      5.61
+    ],
+    "pass": true
+  },
+  "n_records": 65131,
+  "n_studies_macro": 32,
+  "runtime_s": 336,
+  "quick": false
+}

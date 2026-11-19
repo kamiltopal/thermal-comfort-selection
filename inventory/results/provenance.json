@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-11-19T07:41:52.737447+00:00",
+  "dataset": "ASHRAE Global Thermal Comfort Database II v2.1.0",
+  "source_urls": {
+    "measurements": "https://raw.githubusercontent.com/CenterForTheBuiltEnvironment/ashrae-db-II/master/v2.1.0/db_measurements_v2.1.0.csv.gz",
+    "metadata": "https://raw.githubusercontent.com/CenterForTheBuiltEnvironment/ashrae-db-II/master/v2.1.0/db_metadata.csv"
+  },
+  "source_files": {
+    "measurements": {
+      "path": "/home/claude/ashrae_raw/db_measurements_v2.1.0.csv.gz",
+      "sha256": "9722be588ec3e779de21679513711e2d980138359a1b44bb9775e9499bc68380"
+    },
+    "metadata": {
+      "path": "/home/claude/ashrae_raw/db_metadata.csv",
+      "sha256": "af6770a2b469f079cd172bd6632d1ae726a3a663515126816ff6d2d8f51bfc10"
+    }
+  },
+  "counts": {
+    "all_records": 109033,
+    "joined_metadata_records": 109033,
+    "without_metadata_records": 0,
+    "valid_tsv": 99167,
+    "valid_preference": 85991,
+    "paired_tsv_preference": 79335,
+    "tsv_only": 19832,
+    "preference_only": 6656,
+    "neither": 3210,
+    "paired_ta_rh": 76435,
+    "paired_full_six": 44783,
+    "all_valid_tsv_with_full_six": 54703,
+    "paired_with_known_study": 77915,
+    "paired_without_study": 1420,
+    "unique_buildings_total": 809,
+    "unique_buildings_paired": 665,
+    "distinct_known_publications_total": 70,
+    "distinct_known_publications_paired": 47,
+    "unrecognized_nonmissing_preference": 0,
+    "invalid_nonmissing_tsv": 7004
+  },
+  "assumptions": [
+    "Strict labels: TSV integer -3..+3; preference cooler/no change/warmer.",
+    "Study defined by nonempty publication string; missing publications not treated as independent studies.",
+    "No imputation; all counts are raw observational availability.",
+    "Labels collected in the same observation are not independent survey measurements.",
+    "No assertion of CTCD independence or overlap-free evaluation."
+  ]
+}

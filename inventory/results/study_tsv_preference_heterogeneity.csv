@@ -1,0 +1,48 @@
+﻿publication,contributor,paired,share_pct,sign_map_acc,pct_no_change,P(warmer|tsv=-1),P(cooler|tsv=0),P(warmer|tsv=0),P(cooler|tsv=1)
+"Oseland, N. A. (1998). Acceptable Temperature Ranges in Naturally Ventilated and Air-Conditioned Offices. ASHRAE Transactions, 104(1B)",Nigel Oseland,19400,24.45,0.833,44.1,0.75,0.04,0.07,0.69
+https://doi.org/10.1016/j.buildenv.2015.12.019,Sanyogita Manu,6120,7.71,0.739,60.8,0.39,0.12,0.06,0.75
+https://doi.org/10.1016/j.buildenv.2014.01.002,Indraganti Madhavi,6048,7.62,0.55,40.1,0.25,0.35,0.06,0.77
+"Stoops, J. L.The thermal environmentand occupant perceptions in European office buildings. Doctoral thesis. Chalmers University of Technology, 2000. ISBN: 993-356207-x.",John Stoops,4326,5.45,0.836,61.4,0.53,0.03,0.02,0.76
+"Nicol, J. F.,  Jami, G. N., Sykes, O., Humpherys, M., Roaf, S. & Hancock, M. (1994). Thermal Comfort in Pakistan. Oxford Brookes University.",Fergus Nicol,4141,5.22,0.824,42.3,0.71,0.15,0.09,0.91
+"De Vecchi, R. et al. Thermal history and its influence on occupants' thermal acceptability and cooling preferences in warm-humid climates: a new desire for comfort? Proceedings of 7th Windsor Conference: The changing context of comfort in an unpredictable world Cumberland Lodge, Windsor, UK, 12-15 April 2012. London: Network for Comfort and Energy Use in Buildings, http://nceub.org.uk.",Renata De Vecchi,3163,3.99,0.785,69.4,0.5,0.04,0.02,0.61
+"Honnekeri, A., Brager, G., Dhaka, S., & Mathur, J. (2014). Comfort and adaptation in mixed-mode buildings in a hot-dry climate.",Shivraj Dhaka and Jyotirmay Mathur,2856,3.6,0.572,28.1,0.38,0.5,0.09,0.9
+"Kwok, A.G. (1998). Thermal Comfort in Tropical Classrooms. ASHRAE Transactions, 104.",Alison Kwok,2247,2.83,0.495,46.1,0.12,0.4,0.03,0.83
+https://doi.org/10.1016/j.buildenv.2022.109187,Rajan Rawal,2170,2.74,0.59,50.8,0.33,0.32,0.05,0.81
+https://doi.org/10.1016/j.buildenv.2009.06.005,Christhina Candido,2074,2.61,0.746,50.0,0.34,0.22,0.03,0.82
+"Gail Brager, Gwelen Paliaga, Richard de Dear. Operable windows, personal control and occupant comfort. ASHRAE Transactions. 110(2)",Gwelen Paliaga,1976,2.49,0.706,57.9,0.32,0.11,0.03,0.67
+https://doi.org/10.1016/j.buildenv.2016.09.024,Siti Aisyah Damiati,1936,2.44,0.566,55.3,0.29,0.19,0.04,0.66
+"Newsham, G. R. & Tiller, D. K. (1995) A field study of Thermal Comfort using questionnaire software. IRC Internal Report. No 708.",Guy Newsham,1832,2.31,0.764,70.0,0.55,0.0,0.03,0.38
+"de Dear, R. J. & Auliciems, A. (1985). Validation of the Predicted Mean Vote model of thermal comfort in six Australian field studies. ASHRAE Transactions, 91(2).",Richard de Dear,1802,2.27,0.744,46.9,0.43,0.13,0.02,0.72
+"Schiller, G. E. (1990) A comparison of measured and predicted comfort in office buildings. ASHRAE Transactions, 96(1).",Gail Brager,1723,2.17,0.746,55.3,0.44,0.08,0.05,0.69
+https://doi.org/10.1016/0960-1481(94)90120-1,Nick Baker,1615,2.04,0.738,43.7,0.2,0.23,0.0,0.68
+https://doi.org/10.3763/asre.2010.0021,Max Deuble and Richard de Dear,1226,1.55,0.831,65.5,0.78,0.0,0.02,0.44
+https://doi.org/10.1016/0378-7788(92)90016-A,John Busch,1093,1.38,0.683,42.3,0.18,0.31,0.01,0.87
+https://doi.org/10.1016/S0378-7788(02)00011-7,Shahin Heidari,891,1.12,0.569,23.5,0.97,0.3,0.35,0.93
+https://doi.org/10.1016/j.buildenv.2013.01.017,Harimi Djamila,890,1.12,0.41,43.5,0.0,0.54,0.01,0.58
+"Nicol, J. F., Humphreys, M. A. & Raja, I. A. (1995). Developing Indoor Temperatures for Naturally Ventilated Buildings. Proceeding for CIBSE National Conference.",Fergus Nicol,877,1.11,0.783,61.2,0.51,0.04,0.05,0.51
+"Donnini, G. et al (1996) Field Study of Occupant Comfort and Office Thermal Environments in a Cold Climate: Final Report. ADN Inc., Montreal, Quebec, Canada.",Giovanna Donnini,869,1.1,0.644,55.2,0.26,0.11,0.02,0.72
+"de Dear, R.J. & Fountain, M.E. (1994). Field experiments on occupant comfort and office thermal environments in a hot- humid climate, ASHRAE Transactions, 100(2).",Richard de Dear,791,1.0,0.579,61.1,0.29,0.14,0.03,0.64
+https://doi.org/10.1016/j.buildenv.2011.04.029,Zhaojun Wang,755,0.95,0.76,59.3,0.93,0.0,0.23,0.46
+https://doi.org/10.1080/17512549.2021.1907224,Jeetika Malik,704,0.89,0.58,49.6,0.16,0.38,0.03,0.88
+https://doi.org/10.1016/j.buildenv.2016.03.014,Marcel Schweiker,626,0.79,0.794,44.7,0.61,0.18,0.04,0.78
+"Cena, K., & de Dear, R. J. (1999). Field study of occupant comfort and office thermal environments in a hot, arid climate. ASHRAE Transactions, 105.",Richard de Dear,599,0.76,0.648,62.8,0.43,0.05,0.03,0.48
+"Loveday D. L., Webb L. H., Verma P., Cook M. J., Rawal R., Vadodaria K., Cropper P., Brager G., Zhang H., Foldvary V., Arens E., Babich F., Cobb R., Ariffin R., Kaam S., Toledo L. The Role of Air Motion for Providing Thermal Comfort in Residential / Mixed Mode Buildings: Multi-partner Global Innovation Initiative (GII) Project. Proceedings of 9th Windsor Conference. (2016) Windsor, UK.",Lynda Webb,594,0.75,0.567,56.6,0.35,0.15,0.12,0.47
+"Honnekeri, A. Pigman, M. C. Zhang, H. Arens, E. Fountain, M. Zhai, Y. Dutton, S. Use of adaptive actions and thermal comfort in a naturally ventilated office, Proceedings of the 13th International Conference Indoor Air (2014) Hong Kong.",Anoop Honnekeri,521,0.66,0.885,73.5,0.73,0.02,0.0,0.64
+https://doi.org/10.1016/j.buildenv.2018.01.018,Federico Tartarini,508,0.64,0.872,67.9,0.84,0.05,0.05,0.67
+https://doi.org/10.1016/j.enbuild.2014.03.054,Zhaojun Wang,478,0.6,0.69,58.6,0.6,0.1,0.1,0.48
+https://doi.org/10.1016/j.enbuild.2007.02.013,Cornelia Moosmann,417,0.53,0.95,59.5,,0.02,0.01,0.92
+"Akande, O. K., & Adebamowo, M. A. (2010, April). Indoor thermal comfort for residential buildings in hot-dry climate of Nigeria. In Proceedings of Conference: Adapting to Change: New Thinking on Comfort, Cumberland Lodge, Windsor, UK (Vol. 911, p. 133144).",Michael Adebamowo,412,0.52,0.93,4.6,,,,0.88
+"Benton, C. C. and Brager, G. S. (1994) Sunset Building: Final Report; A study of occupant thermal comfort in support of PG&E's advanced customer technology test (ACT2) for Maximum Energy Efficiency.",Gail Brager,296,0.37,0.51,63.9,0.02,0.01,0.09,0.04
+"Pustayova, H. Evaluation of Energy Performance and Thermal Comfort of Dwellings in the Process of Refurbishment, Doctoral thesis (2013), Slovak University of Technology.",Hana Pustayova,283,0.36,0.258,76.3,,0.06,0.22,0.04
+"Andamon, Mary Myla. Thermal comfort and building energy consumption in the Philippine context. PLEA 2006-The 23rd Conference on Passive and Low Energy Architecture. 2006.",Myla Mary Andamon,277,0.35,0.303,59.6,0.08,0.27,0.06,
+"P. Zangheri, L. Pagliano, R. Armani, M. Santamouris, A. Freire, J.L. Alexandre, F. Nicol (2010). Thermal compliance in existing buildings. Deliverable number: CC WP5 D5.1. Report of the European project: EIE-07-190",Salvatore Carlucci,246,0.31,0.545,60.2,,0.01,0.02,0.0
+https://doi.org/10.24538/jhesj.15.1_5,Kazuyo Tsuzuki,190,0.24,0.847,79.5,,0.07,0.09,
+https://doi.org/10.1016/j.enbuild.2020.109761,Harimi Djamila,171,0.22,0.404,38.0,0.16,0.5,0.04,
+https://doi.org/10.1016/j.buildenv.2017.06.009,Veronika Foldvary,168,0.21,0.607,36.9,,0.03,0.32,0.09
+https://doi.org/10.1016/j.renene.2012.01.017,Ramona Romero,161,0.2,0.652,37.3,,0.38,0.05,
+"Benton, C. C. & Brager, G. S. Advanced Customer Technology Test (ACT2) Verifone Progress Report.",Gail Brager,100,0.13,0.57,71.0,,0.0,0.02,
+"Benton, C. et al. Advanced Customer Technology Test (ACT2) CSAA Progress Report.",Gail Brager,100,0.13,0.47,59.0,,0.0,0.12,0.03
+"Brown, J. C. (1995). Thermal Comfort Studies in Modern Industrial Buildings, Ph.D. Thesis, University of Wales, Cardiff.",Jill Brown,77,0.1,0.364,57.1,,,,
+Indoor Climate Survey at Espergearde Gymnasium. Master thesis. Technical University of Denmark. Departmentof Civil Engineering. 2012.,Jorn Toftum,64,0.08,0.672,37.5,,,,
+"Kim, H. 2012. Methodology for rating a building's overall performance based on the ASHRAE/CIBSE/USGBC Performance Measurement Protocols for Commercial Buildings. Ph.D. dissertation, Department of Architecture, Texas A&M University.",Hyojin Kim,62,0.08,0.581,54.8,,,,
+https://doi.org/10.1016/S0038-092X(03)00147-6,Kwok Alison,40,0.05,0.25,62.5,,,,
