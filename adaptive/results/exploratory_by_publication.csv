@@ -1,0 +1,31 @@
+pub,n,cooling,climate,t3_minus_mbase_pp,abs_dev,clim1
+"Andamon, Mary Myla. Thermal comfort and building energy consumption in the Philippine context. PLEA 2006-The 23rd Conference on Passive and Low Energy Architecture. 2006.",277,air conditioned,tropical wet savanna,-15.451263537906135,3.13,t
+"Benton, C. C. & Brager, G. S. Advanced Customer Technology Test (ACT2) Verifone Progress Report.",100,air conditioned,mediterranean,0.0,1.2035,m
+"Benton, C. C. and Brager, G. S. (1994) Sunset Building: Final Report; A study of occupant thermal comfort in support of PG&E's advanced customer technology test (ACT2) for Maximum Energy Efficiency.",296,air conditioned,mediterranean,0.4729729729729737,0.6505000000000001,m
+"Benton, C. et al. Advanced Customer Technology Test (ACT2) CSAA Progress Report.",100,air conditioned,mediterranean,0.0,1.853,m
+"Brown, J. C. (1995). Thermal Comfort Studies in Modern Industrial Buildings, Ph.D. Thesis, University of Wales, Cardiff.",77,air conditioned,west coast marine,-3.116883116883118,1.935,w
+"Cena, K., & de Dear, R. J. (1999). Field study of occupant comfort and office thermal environments in a hot, arid climate. ASHRAE Transactions, 105.",588,air conditioned,hot arid,-1.3605442176870763,1.076,h
+"De Vecchi, R. et al. Thermal history and its influence on occupants' thermal acceptability and cooling preferences in warm-humid climates: a new desire for comfort? Proceedings of 7th Windsor Conference: The changing context of comfort in an unpredictable world Cumberland Lodge, Windsor, UK, 12-15 April 2012. London: Network for Comfort and Energy Use in Buildings, http://nceub.org.uk.",3163,mixed mode,humid subtropical,-0.4489408789124294,1.242,h
+"Donnini, G. et al (1996) Field Study of Occupant Comfort and Office Thermal Environments in a Cold Climate: Final Report. ADN Inc., Montreal, Quebec, Canada.",869,air conditioned,continental subarctic,1.6800920598389002,1.4,c
+"Honnekeri, A., Brager, G., Dhaka, S., & Mathur, J. (2014). Comfort and adaptation in mixed-mode buildings in a hot-dry climate.",2584,naturally ventilated,hot semi-arid,-3.4055727554179516,3.321,h
+"Kim, H. 2012. Methodology for rating a building's overall performance based on the ASHRAE/CIBSE/USGBC Performance Measurement Protocols for Commercial Buildings. Ph.D. dissertation, Department of Architecture, Texas A&M University.",57,air conditioned,humid subtropical,-5.614035087719299,2.712,h
+"Loveday D. L., Webb L. H., Verma P., Cook M. J., Rawal R., Vadodaria K., Cropper P., Brager G., Zhang H., Foldvary V., Arens E., Babich F., Cobb R., Ariffin R., Kaam S., Toledo L. The Role of Air Motion for Providing Thermal Comfort in Residential / Mixed Mode Buildings: Multi-partner Global Innovation Initiative (GII) Project. Proceedings of 9th Windsor Conference. (2016) Windsor, UK.",228,mixed mode,hot semi-arid,8.157894736842097,3.151,h
+"Nicol, J. F.,  Jami, G. N., Sykes, O., Humpherys, M., Roaf, S. & Hancock, M. (1994). Thermal Comfort in Pakistan. Oxford Brookes University.",4141,naturally ventilated,desert (hot arid),0.7969089591886025,3.613,d
+"Nicol, J. F., Humphreys, M. A. & Raja, I. A. (1995). Developing Indoor Temperatures for Naturally Ventilated Buildings. Proceeding for CIBSE National Conference.",661,naturally ventilated,west coast marine,1.4523449319213233,1.158,w
+"Schiller, G. E. (1990) A comparison of measured and predicted comfort in office buildings. ASHRAE Transactions, 96(1).",1713,air conditioned,mediterranean,0.5604203152364207,1.241,m
+"Stoops, J. L.The thermal environmentand occupant perceptions in European office buildings. Doctoral thesis. Chalmers University of Technology, 2000. ISBN: 993-356207-x.",4189,mixed mode,temperate oceanic,1.2413463833850558,2.149,t
+"de Dear, R. J. & Auliciems, A. (1985). Validation of the Predicted Mean Vote model of thermal comfort in six Australian field studies. ASHRAE Transactions, 91(2).",1798,air conditioned,humid subtropical,-7.953281423804226,1.6165,h
+"de Dear, R.J. & Fountain, M.E. (1994). Field experiments on occupant comfort and office thermal environments in a hot- humid climate, ASHRAE Transactions, 100(2).",791,air conditioned,tropical savanna,0.025284450063212116,1.261,t
+https://doi.org/10.1016/0378-7788(92)90016-A,1088,air conditioned,tropical savanna,-17.187499999999993,3.526,t
+https://doi.org/10.1016/0960-1481(94)90120-1,1097,naturally ventilated,mediterranean,12.45214220601641,4.001,m
+https://doi.org/10.1016/S0378-7788(02)00011-7,377,naturally ventilated,hot-summer mediterranean,-12.042440318302383,1.0,h
+https://doi.org/10.1016/j.buildenv.2013.01.017,754,naturally ventilated,tropical rainforest,-0.3713527851458953,4.5835,t
+https://doi.org/10.1016/j.buildenv.2014.01.002,6048,mixed mode,hot semi-arid,-2.536375661375656,1.353,h
+https://doi.org/10.1016/j.buildenv.2015.12.019,4290,air conditioned,tropical wet savanna,-2.7086247086247073,2.402,t
+https://doi.org/10.1016/j.buildenv.2016.03.014,617,mixed mode,temperate oceanic,2.8525121555915742,1.653,t
+https://doi.org/10.1016/j.buildenv.2016.09.024,1369,air conditioned,tropical,-3.3601168736303864,2.266,t
+https://doi.org/10.1016/j.buildenv.2018.01.018,481,mixed mode,humid subtropical,1.5800415800415801,1.419,h
+https://doi.org/10.1016/j.buildenv.2022.109187,2170,mixed mode,tropical wet savanna,5.382488479262671,3.2335000000000003,t
+https://doi.org/10.1016/j.enbuild.2007.02.013,408,naturally ventilated,temperate oceanic,-1.3235294117647012,1.1349999999999998,t
+https://doi.org/10.1080/17512549.2021.1907224,704,naturally ventilated,tropical wet savanna,5.909090909090908,2.275,t
+https://doi.org/10.3763/asre.2010.0021,1226,mixed mode,humid subtropical,-0.7667210440456818,0.788,h

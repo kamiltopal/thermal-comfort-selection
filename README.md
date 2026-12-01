@@ -11,6 +11,7 @@ best matches occupants' observed thermal preference? Data: ASHRAE Global Thermal
 | `full/` | Pre-registered full experiment v2: 5 repeats, 8 candidate models, selection regret (H3) |
 | `sensitivity/` | Post hoc contributor-grouped sensitivity (protocol committed before code) |
 | `extensions/` | Pre-registered v3: outdoor temperature, ASHRAE 55 adaptive rule, few local labels |
+| `adaptive/` | Pre-registered v4: adaptive-comfort deviation as a feature, wider outdoor coverage |
 
 Raw data is not stored here. Scripts download it from the official repository:
 https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II
@@ -28,3 +29,5 @@ H3 selection regret +0.20 pp did not pass. Run: `python full/run.py --measuremen
 Post hoc contributor grouping (`sensitivity/RESULTS.md`): M(P) − M(C) = −0.43 pp [−1.10, 0.21]; conclusions unchanged.
 Extensions v3 (`extensions/RESULTS.md`): H5 outdoor temperature under P −0.09 pp (not passed; raises record-wise optimism),
 H6 model over local majority (k=20) +5.48 pp passed, H7 prior-shift calibration −0.81 pp not passed; untrained adaptive rule ≈ model on new sources.
+Adaptive v4 (`adaptive/RESULTS.md`, 30 publications): H8 deviation feature under P +0.13 pp [−1.19, 1.34] and
+H9 model over adaptive rule +1.30 pp [−0.52, 3.40] not passed; optimism 5.2–5.7 pp for every feature set.
