@@ -1,0 +1,32 @@
+{
+  "reps": 5,
+  "records": 65131,
+  "out_records": 32962,
+  "H5_outdoor_temperature": {
+    "diff_pp": -0.09,
+    "ci_pp": [
+      -0.54,
+      0.32
+    ],
+    "pass": false
+  },
+  "H6_model_over_local_majority": {
+    "diff_pp": 5.48,
+    "ci_pp": [
+      3.24,
+      8.13
+    ],
+    "share_pubs_better": 0.781,
+    "pass": true
+  },
+  "H7_calibration_gain": {
+    "diff_pp": -0.81,
+    "ci_pp": [
+      -1.81,
+      0.16
+    ],
+    "share_pubs_better": 0.312,
+    "pass": false
+  },
+  "runtime_s": 1983
+}
