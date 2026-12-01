@@ -64,3 +64,5 @@ records=65131 pubs=32 | OUT subset records=32962 pubs=26 pubs>=50=26
   E1 BASE R fold2 selected=rf_deep t=1176s
   E1 BASE R fold3 selected=rf_deep t=1195s
   E1 BASE R fold4 selected=hgb_deep t=1212s
+  E1 BASE+OUT R fold0 selected=rf_deep t=1233s
+  E1 BASE+OUT R fold1 selected=rf_deep t=1254s
