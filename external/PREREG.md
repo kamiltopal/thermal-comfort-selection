@@ -92,3 +92,15 @@ değer:** tüm eğitim dünyasıyla eğitilen modelin 30 yeni kaynaktaki kaynak-
 - Bütün hipotez sonuçları, geçsin ya da geçmesin, makalede raporlanır. Eşleme kuralları ve tohumlar değiştirilmez;
   zorunlu bir sapma olursa (ör. bir değer sözlükte yoksa) sapma `RESULTS.md`'de gerekçesiyle yazılır.
 - CTCD ham verisi depoya konmaz; betikler indirilen klasörün yolunu argüman olarak alır.
+
+## Değişiklik 1 (2026-12-06, tam koşudan önce; yalnızca C)
+**Gerekçe:** C'nin tek tekrarlı duman testinde (yalnız sentetik veri; A/B'nin gerçek veri sonuçlarıyla ilgisi yok)
+σ = 0,5 / rf_deep için R − gerçek = −0,03 yp, P − gerçek = −1,23 yp çıktı. Yukarıdaki tasarımda kaynaklar girdilerden
+zayıf biçimde ayırt edilebiliyor (μ_s sd 0,5; 4 bağlam düzeyi), oysa gerçek veride yayınlar iklim, bina tipi, soğutma
+tipi, mevsim ve ölçüm aralıklarıyla güçlü biçimde ayırt edilebilir. Kayıt bazlı iyimserlik hem kaynak etkisi hem de
+kaynağın girdilerden tanınabilmesi gerektirir; bu ikinci koşul tasarımda eksik kalmıştı.
+**Değişiklik:** Orijinal tasarım ("zayıf ayırt edilebilirlik", W) **aynen** koşulur ve raporlanır. Ek olarak "güçlü
+ayırt edilebilirlik" (S) senaryosu koşulur: μ_s ~ N(0, 1,0² I); bağlam c_s ∈ {0, …, 11} (eşit olasılık),
+γ_c = −0,3 + 0,7·c/11; diğer her şey aynı. Tohum S için `9500 + 100·σ_index + rep`.
+**Hipotezler:** H14 ve H15 her iki senaryoda ayrı raporlanır; W sonucu ön kayıttaki asıl sonuçtur, S sonucu
+değişiklik olarak etiketlenir. H16 her iki senaryoda σ = 0 için.
