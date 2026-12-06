@@ -1,0 +1,223 @@
+  W sigma=0.0 rep=0 lr_C1 R=0.597 P=0.598 truth=0.594 t=0s
+  W sigma=0.0 rep=0 rf_deep R=0.613 P=0.610 truth=0.609 t=30s
+  W sigma=0.0 rep=1 lr_C1 R=0.604 P=0.601 truth=0.599 t=30s
+  W sigma=0.0 rep=1 rf_deep R=0.603 P=0.604 truth=0.604 t=53s
+  W sigma=0.0 rep=2 lr_C1 R=0.598 P=0.598 truth=0.608 t=54s
+  W sigma=0.0 rep=2 rf_deep R=0.605 P=0.605 truth=0.620 t=81s
+  W sigma=0.0 rep=3 lr_C1 R=0.609 P=0.606 truth=0.600 t=82s
+  W sigma=0.0 rep=3 rf_deep R=0.615 P=0.612 truth=0.612 t=107s
+  W sigma=0.0 rep=4 lr_C1 R=0.595 P=0.592 truth=0.603 t=108s
+  W sigma=0.0 rep=4 rf_deep R=0.605 P=0.608 truth=0.614 t=139s
+  W sigma=0.0 rep=5 lr_C1 R=0.594 P=0.595 truth=0.604 t=140s
+  W sigma=0.0 rep=5 rf_deep R=0.601 P=0.603 truth=0.615 t=163s
+  W sigma=0.0 rep=6 lr_C1 R=0.602 P=0.600 truth=0.589 t=164s
+  W sigma=0.0 rep=6 rf_deep R=0.612 P=0.609 truth=0.598 t=189s
+  W sigma=0.0 rep=7 lr_C1 R=0.602 P=0.600 truth=0.590 t=189s
+  W sigma=0.0 rep=7 rf_deep R=0.611 P=0.608 truth=0.602 t=214s
+  W sigma=0.0 rep=8 lr_C1 R=0.590 P=0.590 truth=0.589 t=214s
+  W sigma=0.0 rep=8 rf_deep R=0.600 P=0.600 truth=0.602 t=239s
+  W sigma=0.0 rep=9 lr_C1 R=0.595 P=0.593 truth=0.591 t=240s
+  W sigma=0.0 rep=9 rf_deep R=0.607 P=0.605 truth=0.600 t=268s
+  W sigma=0.25 rep=0 lr_C1 R=0.595 P=0.593 truth=0.592 t=268s
+  W sigma=0.25 rep=0 rf_deep R=0.605 P=0.599 truth=0.599 t=290s
+  W sigma=0.25 rep=1 lr_C1 R=0.590 P=0.589 truth=0.598 t=290s
+  W sigma=0.25 rep=1 rf_deep R=0.599 P=0.597 truth=0.608 t=322s
+  W sigma=0.25 rep=2 lr_C1 R=0.601 P=0.600 truth=0.595 t=322s
+  W sigma=0.25 rep=2 rf_deep R=0.608 P=0.601 truth=0.604 t=353s
+  W sigma=0.25 rep=3 lr_C1 R=0.602 P=0.598 truth=0.595 t=354s
+  W sigma=0.25 rep=3 rf_deep R=0.608 P=0.604 truth=0.603 t=375s
+  W sigma=0.25 rep=4 lr_C1 R=0.599 P=0.597 truth=0.582 t=375s
+  W sigma=0.25 rep=4 rf_deep R=0.607 P=0.603 truth=0.595 t=401s
+  W sigma=0.25 rep=5 lr_C1 R=0.590 P=0.587 truth=0.598 t=402s
+  W sigma=0.25 rep=5 rf_deep R=0.592 P=0.584 truth=0.607 t=425s
+  W sigma=0.25 rep=6 lr_C1 R=0.583 P=0.581 truth=0.588 t=426s
+  W sigma=0.25 rep=6 rf_deep R=0.595 P=0.590 truth=0.596 t=452s
+  W sigma=0.25 rep=7 lr_C1 R=0.588 P=0.582 truth=0.592 t=453s
+  W sigma=0.25 rep=7 rf_deep R=0.598 P=0.592 truth=0.601 t=476s
+  W sigma=0.25 rep=8 lr_C1 R=0.600 P=0.595 truth=0.594 t=477s
+  W sigma=0.25 rep=8 rf_deep R=0.606 P=0.604 truth=0.604 t=504s
+  W sigma=0.25 rep=9 lr_C1 R=0.594 P=0.587 truth=0.590 t=504s
+  W sigma=0.25 rep=9 rf_deep R=0.606 P=0.598 truth=0.601 t=536s
+  W sigma=0.5 rep=0 lr_C1 R=0.582 P=0.566 truth=0.581 t=536s
+  W sigma=0.5 rep=0 rf_deep R=0.589 P=0.577 truth=0.589 t=560s
+  W sigma=0.5 rep=1 lr_C1 R=0.587 P=0.573 truth=0.582 t=560s
+  W sigma=0.5 rep=1 rf_deep R=0.594 P=0.580 truth=0.593 t=582s
+  W sigma=0.5 rep=2 lr_C1 R=0.575 P=0.565 truth=0.582 t=582s
+  W sigma=0.5 rep=2 rf_deep R=0.587 P=0.570 truth=0.585 t=614s
+  W sigma=0.5 rep=3 lr_C1 R=0.577 P=0.572 truth=0.571 t=614s
+  W sigma=0.5 rep=3 rf_deep R=0.591 P=0.581 truth=0.581 t=640s
+  W sigma=0.5 rep=4 lr_C1 R=0.595 P=0.589 truth=0.573 t=641s
+  W sigma=0.5 rep=4 rf_deep R=0.604 P=0.589 truth=0.579 t=664s
+  W sigma=0.5 rep=5 lr_C1 R=0.580 P=0.570 truth=0.583 t=664s
+  W sigma=0.5 rep=5 rf_deep R=0.597 P=0.584 truth=0.591 t=695s
+  W sigma=0.5 rep=6 lr_C1 R=0.589 P=0.582 truth=0.578 t=696s
+  W sigma=0.5 rep=6 rf_deep R=0.596 P=0.593 truth=0.585 t=721s
+  W sigma=0.5 rep=7 lr_C1 R=0.590 P=0.585 truth=0.568 t=721s
+  W sigma=0.5 rep=7 rf_deep R=0.597 P=0.594 truth=0.588 t=752s
+  W sigma=0.5 rep=8 lr_C1 R=0.589 P=0.584 truth=0.582 t=753s
+  W sigma=0.5 rep=8 rf_deep R=0.596 P=0.582 truth=0.585 t=783s
+  W sigma=0.5 rep=9 lr_C1 R=0.578 P=0.574 truth=0.573 t=783s
+  W sigma=0.5 rep=9 rf_deep R=0.584 P=0.574 truth=0.582 t=807s
+  W sigma=1.0 rep=0 lr_C1 R=0.563 P=0.538 truth=0.551 t=807s
+  W sigma=1.0 rep=0 rf_deep R=0.574 P=0.543 truth=0.560 t=835s
+  W sigma=1.0 rep=1 lr_C1 R=0.571 P=0.548 truth=0.537 t=835s
+  W sigma=1.0 rep=1 rf_deep R=0.576 P=0.543 truth=0.545 t=857s
+  W sigma=1.0 rep=2 lr_C1 R=0.549 P=0.519 truth=0.540 t=858s
+  W sigma=1.0 rep=2 rf_deep R=0.559 P=0.521 truth=0.533 t=882s
+  W sigma=1.0 rep=3 lr_C1 R=0.555 P=0.518 truth=0.521 t=883s
+  W sigma=1.0 rep=3 rf_deep R=0.564 P=0.520 truth=0.525 t=914s
+  W sigma=1.0 rep=4 lr_C1 R=0.557 P=0.544 truth=0.559 t=915s
+  W sigma=1.0 rep=4 rf_deep R=0.566 P=0.544 truth=0.560 t=944s
+  W sigma=1.0 rep=5 lr_C1 R=0.553 P=0.526 truth=0.536 t=944s
+  W sigma=1.0 rep=5 rf_deep R=0.565 P=0.535 truth=0.525 t=973s
+  W sigma=1.0 rep=6 lr_C1 R=0.546 P=0.522 truth=0.529 t=973s
+  W sigma=1.0 rep=6 rf_deep R=0.557 P=0.524 truth=0.533 t=1001s
+  W sigma=1.0 rep=7 lr_C1 R=0.554 P=0.518 truth=0.521 t=1001s
+  W sigma=1.0 rep=7 rf_deep R=0.560 P=0.525 truth=0.525 t=1029s
+  W sigma=1.0 rep=8 lr_C1 R=0.567 P=0.526 truth=0.537 t=1030s
+  W sigma=1.0 rep=8 rf_deep R=0.575 P=0.529 truth=0.532 t=1060s
+  W sigma=1.0 rep=9 lr_C1 R=0.570 P=0.549 truth=0.538 t=1060s
+  W sigma=1.0 rep=9 rf_deep R=0.581 P=0.554 truth=0.545 t=1086s
+  S sigma=0.0 rep=0 lr_C1 R=0.599 P=0.582 truth=0.585 t=1086s
+  S sigma=0.0 rep=0 rf_deep R=0.622 P=0.611 truth=0.621 t=1108s
+  S sigma=0.0 rep=1 lr_C1 R=0.599 P=0.586 truth=0.585 t=1108s
+  S sigma=0.0 rep=1 rf_deep R=0.630 P=0.618 truth=0.615 t=1132s
+  S sigma=0.0 rep=2 lr_C1 R=0.602 P=0.577 truth=0.570 t=1132s
+  S sigma=0.0 rep=2 rf_deep R=0.649 P=0.623 truth=0.615 t=1152s
+  S sigma=0.0 rep=3 lr_C1 R=0.617 P=0.612 truth=0.627 t=1152s
+  S sigma=0.0 rep=3 rf_deep R=0.636 P=0.631 truth=0.643 t=1173s
+  S sigma=0.0 rep=4 lr_C1 R=0.608 P=0.599 truth=0.591 t=1173s
+  S sigma=0.0 rep=4 rf_deep R=0.636 P=0.623 truth=0.637 t=1199s
+  S sigma=0.0 rep=5 lr_C1 R=0.614 P=0.606 truth=0.613 t=1200s
+  S sigma=0.0 rep=5 rf_deep R=0.640 P=0.625 truth=0.637 t=1223s
+  S sigma=0.0 rep=6 lr_C1 R=0.614 P=0.603 truth=0.602 t=1224s
+  S sigma=0.0 rep=6 rf_deep R=0.638 P=0.628 truth=0.623 t=1252s
+  S sigma=0.0 rep=7 lr_C1 R=0.627 P=0.590 truth=0.590 t=1253s
+  S sigma=0.0 rep=7 rf_deep R=0.664 P=0.642 truth=0.623 t=1272s
+  S sigma=0.0 rep=8 lr_C1 R=0.611 P=0.590 truth=0.581 t=1273s
+  S sigma=0.0 rep=8 rf_deep R=0.637 P=0.624 truth=0.624 t=1295s
+  S sigma=0.0 rep=9 lr_C1 R=0.603 P=0.579 truth=0.581 t=1296s
+  S sigma=0.0 rep=9 rf_deep R=0.641 P=0.623 truth=0.623 t=1319s
+  S sigma=0.25 rep=0 lr_C1 R=0.610 P=0.605 truth=0.579 t=1320s
+  S sigma=0.25 rep=0 rf_deep R=0.626 P=0.621 truth=0.623 t=1339s
+  S sigma=0.25 rep=1 lr_C1 R=0.607 P=0.601 truth=0.583 t=1340s
+  S sigma=0.25 rep=1 rf_deep R=0.625 P=0.615 truth=0.616 t=1364s
+  S sigma=0.25 rep=2 lr_C1 R=0.593 P=0.575 truth=0.585 t=1365s
+  S sigma=0.25 rep=2 rf_deep R=0.625 P=0.600 truth=0.616 t=1390s
+  S sigma=0.25 rep=3 lr_C1 R=0.610 P=0.594 truth=0.594 t=1390s
+  S sigma=0.25 rep=3 rf_deep R=0.633 P=0.607 truth=0.622 t=1414s
+  S sigma=0.25 rep=4 lr_C1 R=0.590 P=0.576 truth=0.569 t=1414s
+  S sigma=0.25 rep=4 rf_deep R=0.618 P=0.594 truth=0.597 t=1440s
+  S sigma=0.25 rep=5 lr_C1 R=0.594 P=0.580 truth=0.572 t=1441s
+  S sigma=0.25 rep=5 rf_deep R=0.621 P=0.603 truth=0.614 t=1462s
+  S sigma=0.25 rep=6 lr_C1 R=0.594 P=0.581 truth=0.579 t=1463s
+  S sigma=0.25 rep=6 rf_deep R=0.615 P=0.606 truth=0.606 t=1479s
+  S sigma=0.25 rep=7 lr_C1 R=0.599 P=0.586 truth=0.568 t=1480s
+  S sigma=0.25 rep=7 rf_deep R=0.632 P=0.621 truth=0.602 t=1502s
+  S sigma=0.25 rep=8 lr_C1 R=0.588 P=0.568 truth=0.586 t=1502s
+  S sigma=0.25 rep=8 rf_deep R=0.615 P=0.596 truth=0.599 t=1517s
+  S sigma=0.25 rep=9 lr_C1 R=0.592 P=0.571 truth=0.591 t=1518s
+  S sigma=0.25 rep=9 rf_deep R=0.622 P=0.604 truth=0.623 t=1542s
+  S sigma=0.5 rep=0 lr_C1 R=0.591 P=0.565 truth=0.575 t=1543s
+  S sigma=0.5 rep=0 rf_deep R=0.613 P=0.573 truth=0.603 t=1566s
+  S sigma=0.5 rep=1 lr_C1 R=0.609 P=0.575 truth=0.572 t=1567s
+  S sigma=0.5 rep=1 rf_deep R=0.644 P=0.615 truth=0.584 t=1589s
+  S sigma=0.5 rep=2 lr_C1 R=0.600 P=0.548 truth=0.577 t=1590s
+  S sigma=0.5 rep=2 rf_deep R=0.636 P=0.589 truth=0.619 t=1610s
+  S sigma=0.5 rep=3 lr_C1 R=0.608 P=0.580 truth=0.574 t=1611s
+  S sigma=0.5 rep=3 rf_deep R=0.644 P=0.608 truth=0.617 t=1634s
+  S sigma=0.5 rep=4 lr_C1 R=0.584 P=0.541 truth=0.588 t=1635s
+  S sigma=0.5 rep=4 rf_deep R=0.624 P=0.584 truth=0.616 t=1654s
+  S sigma=0.5 rep=5 lr_C1 R=0.616 P=0.576 truth=0.555 t=1655s
+  S sigma=0.5 rep=5 rf_deep R=0.635 P=0.607 truth=0.604 t=1676s
+  S sigma=0.5 rep=6 lr_C1 R=0.616 P=0.587 truth=0.569 t=1676s
+  S sigma=0.5 rep=6 rf_deep R=0.642 P=0.609 truth=0.591 t=1696s
+  S sigma=0.5 rep=7 lr_C1 R=0.592 P=0.572 truth=0.550 t=1697s
+  S sigma=0.5 rep=7 rf_deep R=0.612 P=0.594 truth=0.582 t=1719s
+  S sigma=0.5 rep=8 lr_C1 R=0.596 P=0.573 truth=0.560 t=1720s
+  S sigma=0.5 rep=8 rf_deep R=0.626 P=0.606 truth=0.602 t=1739s
+  S sigma=0.5 rep=9 lr_C1 R=0.581 P=0.561 truth=0.559 t=1740s
+  S sigma=0.5 rep=9 rf_deep R=0.621 P=0.585 truth=0.621 t=1765s
+  S sigma=1.0 rep=0 lr_C1 R=0.551 P=0.485 truth=0.507 t=1766s
+  S sigma=1.0 rep=0 rf_deep R=0.596 P=0.498 truth=0.528 t=1788s
+  S sigma=1.0 rep=1 lr_C1 R=0.545 P=0.451 truth=0.517 t=1789s
+  S sigma=1.0 rep=1 rf_deep R=0.608 P=0.479 truth=0.547 t=1814s
+  S sigma=1.0 rep=2 lr_C1 R=0.535 P=0.467 truth=0.553 t=1814s
+  S sigma=1.0 rep=2 rf_deep R=0.606 P=0.517 truth=0.548 t=1838s
+  S sigma=1.0 rep=3 lr_C1 R=0.578 P=0.528 truth=0.573 t=1839s
+  S sigma=1.0 rep=3 rf_deep R=0.609 P=0.530 truth=0.558 t=1857s
+  S sigma=1.0 rep=4 lr_C1 R=0.538 P=0.502 truth=0.542 t=1857s
+  S sigma=1.0 rep=4 rf_deep R=0.581 P=0.509 truth=0.560 t=1881s
+  S sigma=1.0 rep=5 lr_C1 R=0.606 P=0.488 truth=0.519 t=1882s
+  S sigma=1.0 rep=5 rf_deep R=0.643 P=0.496 truth=0.524 t=1903s
+  S sigma=1.0 rep=6 lr_C1 R=0.558 P=0.459 truth=0.539 t=1904s
+  S sigma=1.0 rep=6 rf_deep R=0.614 P=0.500 truth=0.565 t=1927s
+  S sigma=1.0 rep=7 lr_C1 R=0.586 P=0.511 truth=0.532 t=1927s
+  S sigma=1.0 rep=7 rf_deep R=0.631 P=0.551 truth=0.568 t=1948s
+  S sigma=1.0 rep=8 lr_C1 R=0.592 P=0.481 truth=0.504 t=1949s
+  S sigma=1.0 rep=8 rf_deep R=0.629 P=0.507 truth=0.543 t=1967s
+  S sigma=1.0 rep=9 lr_C1 R=0.579 P=0.501 truth=0.508 t=1968s
+  S sigma=1.0 rep=9 rf_deep R=0.638 P=0.518 truth=0.502 t=1990s
+scenario  sigma learner  R_minus_truth_mean  R_minus_truth_p2_5  R_minus_truth_p97_5  P_minus_truth_mean  absP_minus_truth_mean  absR_minus_truth_mean  P_minus_truth_p2_5  P_minus_truth_p97_5  truth_mean  share_neutral
+       S   0.00   lr_C1                1.70               -0.71                 3.57               -0.00                   0.54                   1.89               -1.31                 0.87        0.59           0.45
+       S   0.00 rf_deep                1.34               -0.57                 3.95               -0.11                   0.85                   1.51               -1.36                 1.68        0.63           0.45
+       S   0.25   lr_C1                1.71                0.09                 3.11                0.31                   1.26                   1.71               -2.01                 2.37        0.58           0.48
+       S   0.25 rf_deep                1.12               -0.04                 2.82               -0.52                   0.91                   1.15               -1.88                 1.50        0.61           0.48
+       S   0.50   lr_C1                3.14                0.09                 5.77                0.00                   1.73                   3.21               -4.30                 2.23        0.57           0.45
+       S   0.50 rf_deep                2.57                0.21                 5.76               -0.70                   2.03                   2.57               -3.45                 2.75        0.60           0.45
+       S   1.00   lr_C1                3.71               -1.51                 8.78               -4.22                   4.22                   4.16               -8.47                -1.06        0.53           0.43
+       S   1.00 rf_deep                7.14                2.80                13.21               -3.35                   3.68                   7.14               -6.69                 0.87        0.54           0.43
+       W   0.00   lr_C1                0.20               -0.98                 1.25                0.07                   0.67                   0.75               -1.10                 1.06        0.60           0.52
+       W   0.00 rf_deep               -0.03               -1.46                 1.31               -0.12                   0.58                   0.78               -1.39                 1.03        0.61           0.52
+       W   0.25   lr_C1                0.19               -0.82                 1.52               -0.16                   0.65                   0.68               -1.07                 1.26        0.59           0.52
+       W   0.25 rf_deep                0.06               -1.38                 1.05               -0.44                   0.63                   0.63               -2.00                 0.67        0.60           0.52
+       W   0.50   lr_C1                0.68               -0.61                 2.19               -0.13                   0.94                   0.88               -1.65                 1.66        0.58           0.51
+       W   0.50 rf_deep                0.77               -0.02                 2.24               -0.34                   0.83                   0.78               -1.42                 0.97        0.59           0.51
+       W   1.00   lr_C1                2.15                0.03                 3.39               -0.62                   1.06                   2.20               -1.97                 1.10        0.54           0.47
+       W   1.00 rf_deep                2.95                0.84                 4.27               -0.46                   0.85                   2.95               -1.71                 1.00        0.54           0.47
+{
+  "reps": 10,
+  "W": {
+    "H14_R_overstates_truth_sigma0.5_rf_deep": {
+      "mean_pp": 0.77,
+      "p2_5_pp": -0.02,
+      "pass": false
+    },
+    "H15_P_tracks_truth_sigma0.5_rf_deep": {
+      "mean_abs_pp": 0.83,
+      "pass": true
+    },
+    "H16_no_optimism_sigma0": {
+      "lr_C1": {
+        "mean_abs_pp": 0.75,
+        "pass": true
+      },
+      "rf_deep": {
+        "mean_abs_pp": 0.78,
+        "pass": true
+      }
+    }
+  },
+  "S": {
+    "H14_R_overstates_truth_sigma0.5_rf_deep": {
+      "mean_pp": 2.57,
+      "p2_5_pp": 0.21,
+      "pass": true
+    },
+    "H15_P_tracks_truth_sigma0.5_rf_deep": {
+      "mean_abs_pp": 2.03,
+      "pass": false
+    },
+    "H16_no_optimism_sigma0": {
+      "lr_C1": {
+        "mean_abs_pp": 1.89,
+        "pass": false
+      },
+      "rf_deep": {
+        "mean_abs_pp": 1.51,
+        "pass": false
+      }
+    }
+  },
+  "runtime_s": 1990
+}

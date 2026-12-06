@@ -1,0 +1,4 @@
+set,pred,source_macro_acc,n_sources,n,pooled_acc,macro_f1,balanced_acc
+B_CTCD,M_R,0.6395,39,41977,0.6244,0.5891,0.5721
+B_CTCD,M_G,0.5637,39,41977,0.5453,0.486,0.4771
+B_CTCD,T0,0.4602,39,41977,0.4979,0.2216,0.3333

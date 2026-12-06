@@ -12,6 +12,7 @@ best matches occupants' observed thermal preference? Data: ASHRAE Global Thermal
 | `sensitivity/` | Post hoc contributor-grouped sensitivity (protocol committed before code) |
 | `extensions/` | Pre-registered v3: outdoor temperature, ASHRAE 55 adaptive rule, few local labels |
 | `adaptive/` | Pre-registered v4: adaptive-comfort deviation as a feature, wider outdoor coverage |
+| `external/` | Pre-registered v5: external validation on the independent Chinese Thermal Comfort Dataset (sensation target), simulation |
 
 Raw data is not stored here. Scripts download it from the official repository:
 https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II
@@ -31,3 +32,6 @@ Extensions v3 (`extensions/RESULTS.md`): H5 outdoor temperature under P −0.09 
 H6 model over local majority (k=20) +5.48 pp passed, H7 prior-shift calibration −0.81 pp not passed; untrained adaptive rule ≈ model on new sources.
 Adaptive v4 (`adaptive/RESULTS.md`, 30 publications): H8 deviation feature under P +0.13 pp [−1.19, 1.34] and
 H9 model over adaptive rule +1.30 pp [−0.52, 3.40] not passed; optimism 5.2–5.7 pp for every feature set.
+External v5 (`external/RESULTS.md`; CTCD from https://osf.io/d465n/, not stored here): record-wise estimate overstates
+accuracy on the independent database by 10.4 pp [5.6, 15.5] (H10 passed), publication-grouped estimate within 1.3 pp
+(H11 passed); optimism within CTCD 7.6 pp (H13 passed); untrained adaptive rule beats the transferred model by 10.2 pp.
