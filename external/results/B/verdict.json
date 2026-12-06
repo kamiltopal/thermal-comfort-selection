@@ -1,0 +1,15 @@
+{
+  "reps": 3,
+  "dbii_records": 77065,
+  "ctcd_records": 41977,
+  "H13_optimism_within_CTCD": {
+    "diff_pp": 7.58,
+    "ci_pp": [
+      5.36,
+      10.22
+    ],
+    "pass": true
+  },
+  "deviations": [],
+  "runtime_s": 541
+}

@@ -1,0 +1,46 @@
+{
+  "reps": 10,
+  "W": {
+    "H14_R_overstates_truth_sigma0.5_rf_deep": {
+      "mean_pp": 0.77,
+      "p2_5_pp": -0.02,
+      "pass": false
+    },
+    "H15_P_tracks_truth_sigma0.5_rf_deep": {
+      "mean_abs_pp": 0.83,
+      "pass": true
+    },
+    "H16_no_optimism_sigma0": {
+      "lr_C1": {
+        "mean_abs_pp": 0.75,
+        "pass": true
+      },
+      "rf_deep": {
+        "mean_abs_pp": 0.78,
+        "pass": true
+      }
+    }
+  },
+  "S": {
+    "H14_R_overstates_truth_sigma0.5_rf_deep": {
+      "mean_pp": 2.57,
+      "p2_5_pp": 0.21,
+      "pass": true
+    },
+    "H15_P_tracks_truth_sigma0.5_rf_deep": {
+      "mean_abs_pp": 2.03,
+      "pass": false
+    },
+    "H16_no_optimism_sigma0": {
+      "lr_C1": {
+        "mean_abs_pp": 1.89,
+        "pass": false
+      },
+      "rf_deep": {
+        "mean_abs_pp": 1.51,
+        "pass": false
+      }
+    }
+  },
+  "runtime_s": 1990
+}

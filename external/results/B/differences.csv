@@ -1,0 +1,3 @@
+set,comparison,diff_pp,ci_lo_pp,ci_hi_pp,share_pubs_better,n_pubs,rep_min_pp,rep_max_pp
+B_CTCD,H13: M(R) - M(G),7.579,5.355,10.223,0.949,39,6.537,8.358
+B_CTCD,M(G) - T0(G),10.351,4.659,16.683,0.692,39,9.619,11.264

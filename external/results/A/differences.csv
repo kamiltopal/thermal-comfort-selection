@@ -1,0 +1,11 @@
+comparison,diff_pp,ci_lo_pp,ci_hi_pp,set,share_pubs_better,n_pubs
+H10: est_R - ext_R,10.39,5.556,15.466,main,,
+H11: |est_R-ext_R| - |est_P-ext_P|,9.122,0.208,13.567,main,,
+est_P - ext_P,-1.268,-6.142,3.481,main,,
+H12: ext_P - T0,1.307,-3.99,7.154,main,0.538,39.0
+ext_P - T2s(PMV),-3.44,-6.364,-0.585,A_desc_CTCD,0.462,39.0
+ext_P - T3s(adaptive),-10.199,-13.516,-7.011,A_desc_CTCD_tpma,0.071,28.0
+H10: est_R - ext_R,6.722,2.19,11.42,numonly,,
+H11: |est_R-ext_R| - |est_P-ext_P|,3.294,-5.254,10.261,numonly,,
+est_P - ext_P,-3.429,-8.396,1.645,numonly,,
+H12: ext_P - T0,4.49,-1.38,10.691,numonly,0.564,39.0

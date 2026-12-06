@@ -1,0 +1,54 @@
+DB II (no China): records=77065 pubs=40 >=50=39; CTCD: records=41977 sources=60 >=50=39
+class shares DB II / CTCD are not printed before the run (pre-registration)
+  B_rep0 R fold0 selected=rf_deep t=21s
+  B_rep0 R fold1 selected=rf_deep t=41s
+  B_rep0 R fold2 selected=rf_deep t=62s
+  B_rep0 R fold3 selected=rf_deep t=80s
+  B_rep0 R fold4 selected=rf_deep t=99s
+  B_rep0 G fold0 selected=hgb_d3 t=113s
+  B_rep0 G fold1 selected=lr_C1 t=130s
+  B_rep0 G fold2 selected=hgb_d3 t=150s
+  B_rep0 G fold3 selected=lr_C0.01 t=168s
+  B_rep0 G fold4 selected=hgb_d3 t=187s
+  B_rep1 R fold0 selected=rf_deep t=205s
+  B_rep1 R fold1 selected=rf_deep t=223s
+  B_rep1 R fold2 selected=rf_deep t=241s
+  B_rep1 R fold3 selected=rf_deep t=258s
+  B_rep1 R fold4 selected=rf_deep t=277s
+  B_rep1 G fold0 selected=hgb_d3 t=292s
+  B_rep1 G fold1 selected=lr_C1 t=308s
+  B_rep1 G fold2 selected=hgb_d3 t=328s
+  B_rep1 G fold3 selected=lr_C0.01 t=346s
+  B_rep1 G fold4 selected=hgb_deep t=362s
+  B_rep2 R fold0 selected=rf_deep t=380s
+  B_rep2 R fold1 selected=rf_deep t=399s
+  B_rep2 R fold2 selected=rf_deep t=418s
+  B_rep2 R fold3 selected=rf_deep t=437s
+  B_rep2 R fold4 selected=rf_deep t=455s
+  B_rep2 G fold0 selected=hgb_d3 t=471s
+  B_rep2 G fold1 selected=lr_C1 t=487s
+  B_rep2 G fold2 selected=hgb_d3 t=504s
+  B_rep2 G fold3 selected=hgb_d3 t=521s
+  B_rep2 G fold4 selected=hgb_d3 t=541s
+   set pred  source_macro_acc  n_sources     n  pooled_acc  macro_f1  balanced_acc
+B_CTCD  M_R            0.6395         39 41977      0.6244    0.5891        0.5721
+B_CTCD  M_G            0.5637         39 41977      0.5453    0.4860        0.4771
+B_CTCD   T0            0.4602         39 41977      0.4979    0.2216        0.3333
+   set       comparison  diff_pp  ci_lo_pp  ci_hi_pp  share_pubs_better  n_pubs  rep_min_pp  rep_max_pp
+B_CTCD H13: M(R) - M(G)     7.58      5.36     10.22               0.95      39        6.54        8.36
+B_CTCD     M(G) - T0(G)    10.35      4.66     16.68               0.69      39        9.62       11.26
+{
+  "reps": 3,
+  "dbii_records": 77065,
+  "ctcd_records": 41977,
+  "H13_optimism_within_CTCD": {
+    "diff_pp": 7.58,
+    "ci_pp": [
+      5.36,
+      10.22
+    ],
+    "pass": true
+  },
+  "deviations": [],
+  "runtime_s": 541
+}

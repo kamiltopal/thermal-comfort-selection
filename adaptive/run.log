@@ -1,0 +1,236 @@
+OUT2 records=42261 pubs=30 pubs>=50=30 (of 65131, 32 pubs)
+  E1 BASE R fold0 selected=hgb_deep t=31s
+  E1 BASE R fold1 selected=rf_deep t=62s
+  E1 BASE R fold2 selected=rf_deep t=92s
+  E1 BASE R fold3 selected=rf_deep t=121s
+  E1 BASE R fold4 selected=rf_deep t=152s
+  E1 ADAPT R fold0 selected=rf_deep t=183s
+  E1 ADAPT R fold1 selected=rf_deep t=214s
+  E1 ADAPT R fold2 selected=rf_deep t=245s
+  E1 ADAPT R fold3 selected=rf_deep t=277s
+  E1 ADAPT R fold4 selected=rf_deep t=310s
+  E1 BASEDEV R fold0 selected=rf_deep t=344s
+  E1 BASEDEV R fold1 selected=rf_deep t=374s
+  E1 BASEDEV R fold2 selected=rf_deep t=404s
+  E1 BASEDEV R fold3 selected=rf_deep t=434s
+  E1 BASEDEV R fold4 selected=rf_deep t=466s
+  E1 BASE P fold0 selected=hgb_d3 t=497s
+  E1 BASE P fold1 selected=lr_C1 t=515s
+  E1 BASE P fold2 selected=lr_C0.01 t=538s
+  E1 BASE P fold3 selected=lr_C0.01 t=564s
+  E1 BASE P fold4 selected=lr_C0.01 t=590s
+  E1 ADAPT P fold0 selected=rf t=624s
+  E1 ADAPT P fold1 selected=lr_C1 t=643s
+  E1 ADAPT P fold2 selected=lr_C0.01 t=667s
+  E1 ADAPT P fold3 selected=rf t=695s
+  E1 ADAPT P fold4 selected=rf_deep t=726s
+  E1 BASEDEV P fold0 selected=rf t=763s
+  E1 BASEDEV P fold1 selected=rf t=784s
+  E1 BASEDEV P fold2 selected=lr_C0.01 t=809s
+  E1 BASEDEV P fold3 selected=rf t=840s
+  E1 BASEDEV P fold4 selected=rf t=872s
+  E1 BASE R fold0 selected=rf_deep t=901s
+  E1 BASE R fold1 selected=rf_deep t=932s
+  E1 BASE R fold2 selected=rf_deep t=964s
+  E1 BASE R fold3 selected=hgb_deep t=995s
+  E1 BASE R fold4 selected=rf_deep t=1024s
+  E1 ADAPT R fold0 selected=rf_deep t=1054s
+  E1 ADAPT R fold1 selected=hgb_deep t=1084s
+  E1 ADAPT R fold2 selected=rf_deep t=1117s
+  E1 ADAPT R fold3 selected=rf_deep t=1146s
+  E1 ADAPT R fold4 selected=rf_deep t=1177s
+  E1 BASEDEV R fold0 selected=rf_deep t=1212s
+  E1 BASEDEV R fold1 selected=rf_deep t=1246s
+  E1 BASEDEV R fold2 selected=rf_deep t=1279s
+  E1 BASEDEV R fold3 selected=rf_deep t=1311s
+  E1 BASEDEV R fold4 selected=rf_deep t=1343s
+  E1 BASE P fold0 selected=rf t=1372s
+  E1 BASE P fold1 selected=lr_C0.01 t=1397s
+  E1 BASE P fold2 selected=lr_C0.01 t=1418s
+  E1 BASE P fold3 selected=lr_C0.01 t=1445s
+  E1 BASE P fold4 selected=lr_C0.01 t=1470s
+  E1 ADAPT P fold0 selected=rf t=1502s
+  E1 ADAPT P fold1 selected=rf t=1531s
+  E1 ADAPT P fold2 selected=rf t=1558s
+  E1 ADAPT P fold3 selected=rf t=1588s
+  E1 ADAPT P fold4 selected=rf t=1618s
+  E1 BASEDEV P fold0 selected=rf t=1653s
+  E1 BASEDEV P fold1 selected=hgb_deep t=1683s
+  E1 BASEDEV P fold2 selected=rf t=1709s
+  E1 BASEDEV P fold3 selected=rf t=1739s
+  E1 BASEDEV P fold4 selected=rf t=1770s
+  E1 BASE R fold0 selected=rf_deep t=1801s
+  E1 BASE R fold1 selected=rf_deep t=1832s
+  E1 BASE R fold2 selected=rf_deep t=1861s
+  E1 BASE R fold3 selected=rf_deep t=1892s
+  E1 BASE R fold4 selected=rf_deep t=1923s
+  E1 ADAPT R fold0 selected=rf_deep t=1956s
+  E1 ADAPT R fold1 selected=rf_deep t=1986s
+  E1 ADAPT R fold2 selected=rf_deep t=2017s
+  E1 ADAPT R fold3 selected=rf_deep t=2049s
+  E1 ADAPT R fold4 selected=rf_deep t=2081s
+  E1 BASEDEV R fold0 selected=rf_deep t=2113s
+  E1 BASEDEV R fold1 selected=rf_deep t=2148s
+  E1 BASEDEV R fold2 selected=rf_deep t=2181s
+  E1 BASEDEV R fold3 selected=rf_deep t=2213s
+  E1 BASEDEV R fold4 selected=rf_deep t=2249s
+  E1 BASE P fold0 selected=hgb_d3 t=2278s
+  E1 BASE P fold1 selected=lr_C0.01 t=2302s
+  E1 BASE P fold2 selected=lr_C0.01 t=2329s
+  E1 BASE P fold3 selected=lr_C0.01 t=2355s
+  E1 BASE P fold4 selected=lr_C0.01 t=2381s
+  E1 ADAPT P fold0 selected=rf t=2412s
+  E1 ADAPT P fold1 selected=rf t=2437s
+  E1 ADAPT P fold2 selected=lr_C0.01 t=2461s
+  E1 ADAPT P fold3 selected=lr_C0.01 t=2488s
+  E1 ADAPT P fold4 selected=rf t=2517s
+  E1 BASEDEV P fold0 selected=rf t=2549s
+  E1 BASEDEV P fold1 selected=rf t=2575s
+  E1 BASEDEV P fold2 selected=rf t=2603s
+  E1 BASEDEV P fold3 selected=lr_C0.01 t=2633s
+  E1 BASEDEV P fold4 selected=rf t=2664s
+  E1 BASE R fold0 selected=hgb_deep t=2693s
+  E1 BASE R fold1 selected=rf_deep t=2723s
+  E1 BASE R fold2 selected=rf_deep t=2754s
+  E1 BASE R fold3 selected=rf_deep t=2785s
+  E1 BASE R fold4 selected=rf_deep t=2817s
+  E1 ADAPT R fold0 selected=rf_deep t=2846s
+  E1 ADAPT R fold1 selected=rf_deep t=2879s
+  E1 ADAPT R fold2 selected=rf_deep t=2911s
+  E1 ADAPT R fold3 selected=rf_deep t=2940s
+  E1 ADAPT R fold4 selected=rf_deep t=2970s
+  E1 BASEDEV R fold0 selected=rf_deep t=3002s
+  E1 BASEDEV R fold1 selected=rf_deep t=3038s
+  E1 BASEDEV R fold2 selected=rf_deep t=3073s
+  E1 BASEDEV R fold3 selected=rf_deep t=3109s
+  E1 BASEDEV R fold4 selected=rf_deep t=3144s
+  E1 BASE P fold0 selected=rf t=3173s
+  E1 BASE P fold1 selected=mlp t=3198s
+  E1 BASE P fold2 selected=rf t=3233s
+  E1 BASE P fold3 selected=mlp t=3259s
+  E1 BASE P fold4 selected=hgb_d3 t=3287s
+  E1 ADAPT P fold0 selected=rf t=3318s
+  E1 ADAPT P fold1 selected=mlp t=3345s
+  E1 ADAPT P fold2 selected=rf t=3379s
+  E1 ADAPT P fold3 selected=rf t=3405s
+  E1 ADAPT P fold4 selected=rf t=3436s
+  E1 BASEDEV P fold0 selected=rf t=3466s
+  E1 BASEDEV P fold1 selected=rf t=3497s
+  E1 BASEDEV P fold2 selected=rf t=3534s
+  E1 BASEDEV P fold3 selected=rf t=3565s
+  E1 BASEDEV P fold4 selected=rf t=3598s
+  E1 BASE R fold0 selected=rf_deep t=3629s
+  E1 BASE R fold1 selected=rf_deep t=3663s
+  E1 BASE R fold2 selected=rf_deep t=3694s
+  E1 BASE R fold3 selected=rf_deep t=3725s
+  E1 BASE R fold4 selected=hgb_deep t=3755s
+  E1 ADAPT R fold0 selected=rf_deep t=3786s
+  E1 ADAPT R fold1 selected=rf_deep t=3817s
+  E1 ADAPT R fold2 selected=rf_deep t=3846s
+  E1 ADAPT R fold3 selected=rf_deep t=3876s
+  E1 ADAPT R fold4 selected=rf_deep t=3905s
+  E1 BASEDEV R fold0 selected=rf_deep t=3935s
+  E1 BASEDEV R fold1 selected=rf_deep t=3967s
+  E1 BASEDEV R fold2 selected=hgb_deep t=4001s
+  E1 BASEDEV R fold3 selected=rf_deep t=4035s
+  E1 BASEDEV R fold4 selected=rf_deep t=4067s
+  E1 BASE P fold0 selected=rf t=4093s
+  E1 BASE P fold1 selected=lr_C0.01 t=4123s
+  E1 BASE P fold2 selected=lr_C1 t=4147s
+  E1 BASE P fold3 selected=hgb_d3 t=4173s
+  E1 BASE P fold4 selected=lr_C0.01 t=4199s
+  E1 ADAPT P fold0 selected=rf t=4227s
+  E1 ADAPT P fold1 selected=rf t=4259s
+  E1 ADAPT P fold2 selected=lr_C0.01 t=4281s
+  E1 ADAPT P fold3 selected=rf t=4309s
+  E1 ADAPT P fold4 selected=rf t=4342s
+  E1 BASEDEV P fold0 selected=rf t=4370s
+  E1 BASEDEV P fold1 selected=rf t=4403s
+  E1 BASEDEV P fold2 selected=rf t=4428s
+  E1 BASEDEV P fold3 selected=rf t=4455s
+  E1 BASEDEV P fold4 selected=lr_C0.01 t=4484s
+                    set       pred  study_macro_acc  n_pubs     n  pooled_acc  macro_f1  balanced_acc
+                   OUT2    MBASE_R           0.6417      30 42261      0.6377    0.5573        0.5364
+                   OUT2   MADAPT_R           0.6386      30 42261      0.6346    0.5537        0.5329
+                   OUT2 MBASEDEV_R           0.6445      30 42261      0.6385    0.5600        0.5387
+                   OUT2       T0_R           0.5402      30 42261      0.5181    0.2275        0.3333
+                   OUT2    MBASE_P           0.5851      30 42261      0.5756    0.4870        0.4733
+                   OUT2   MADAPT_P           0.5865      30 42261      0.5711    0.4518        0.4480
+                   OUT2 MBASEDEV_P           0.5929      30 42261      0.5813    0.4751        0.4644
+                   OUT2       T0_P           0.5402      30 42261      0.5181    0.2275        0.3333
+                   OUT2         T3           0.5734      30 42261      0.5659    0.4694        0.4612
+                OUT2_NV    MBASE_R           0.6549      16 14779      0.6725    0.6589        0.6385
+                OUT2_NV   MADAPT_R           0.6555      16 14779      0.6709    0.6578        0.6377
+                OUT2_NV MBASEDEV_R           0.6597      16 14779      0.6754    0.6626        0.6427
+                OUT2_NV       T0_R           0.4510      16 14779      0.4618    0.2106        0.3333
+                OUT2_NV    MBASE_P           0.5705      16 14779      0.5793    0.5620        0.5450
+                OUT2_NV   MADAPT_P           0.5792      16 14779      0.5829    0.5294        0.5170
+                OUT2_NV MBASEDEV_P           0.5802      16 14779      0.5863    0.5520        0.5354
+                OUT2_NV       T0_P           0.4510      16 14779      0.4618    0.2106        0.3333
+                OUT2_NV         T3           0.5762      16 14779      0.5925    0.5661        0.5472
+OUT2_restricted_to_tmot    MBASE_R           0.6394      26 32962      0.6262    0.5271        0.5138
+OUT2_restricted_to_tmot   MADAPT_R           0.6360      26 32962      0.6235    0.5235        0.5105
+OUT2_restricted_to_tmot MBASEDEV_R           0.6424      26 32962      0.6270    0.5301        0.5161
+OUT2_restricted_to_tmot       T0_R           0.5314      26 32962      0.5151    0.2267        0.3333
+OUT2_restricted_to_tmot    MBASE_P           0.5761      26 32962      0.5646    0.4483        0.4463
+OUT2_restricted_to_tmot   MADAPT_P           0.5805      26 32962      0.5615    0.4177        0.4265
+OUT2_restricted_to_tmot MBASEDEV_P           0.5841      26 32962      0.5703    0.4314        0.4361
+OUT2_restricted_to_tmot       T0_P           0.5314      26 32962      0.5151    0.2267        0.3333
+OUT2_restricted_to_tmot         T3           0.5717      26 32962      0.5576    0.4358        0.4344
+                    set              comparison  diff_pp  ci_lo_pp  ci_hi_pp  share_pubs_better  n_pubs  rep_min_pp  rep_max_pp
+                   OUT2  H8: MADAPT(P)-MBASE(P)     0.13     -1.19      1.34               0.50      30       -0.56        1.40
+                   OUT2        H9: MADAPT(P)-T3     1.30     -0.52      3.40               0.60      30        0.51        2.12
+                   OUT2    MBASEDEV(P)-MBASE(P)     0.78      0.09      1.41               0.63      30        0.03        1.31
+                   OUT2          MBASEDEV(P)-T3     1.95      0.12      3.96               0.70      30        0.94        2.65
+                   OUT2       MBASE(R)-MBASE(P)     5.65      3.49      8.16               0.90      30        4.06        6.43
+                   OUT2     MADAPT(R)-MADAPT(P)     5.21      3.07      8.04               0.97      30        4.39        6.01
+                   OUT2 MBASEDEV(R)-MBASEDEV(P)     5.15      3.06      7.84               0.90      30        4.63        6.01
+                   OUT2          MBASE(P)-T0(P)     4.49      2.01      7.29               0.57      30        3.63        5.94
+                   OUT2         MADAPT(P)-T0(P)     4.62      2.21      7.15               0.63      30        3.83        5.44
+                   OUT2                T3-T0(P)     3.32      0.38      6.18               0.60      30        3.32        3.32
+                   OUT2             MBASE(P)-T3     1.17     -0.86      3.36               0.50      30        0.31        2.62
+                OUT2_NV  H8: MADAPT(P)-MBASE(P)     0.86     -0.88      2.50               0.62      16       -0.57        3.28
+                OUT2_NV        H9: MADAPT(P)-T3     0.30     -2.21      2.94               0.44      16       -2.69        1.86
+                OUT2_NV    MBASEDEV(P)-MBASE(P)     0.96     -0.37      2.16               0.69      16       -0.21        1.85
+                OUT2_NV          MBASEDEV(P)-T3     0.40     -2.40      3.04               0.50      16       -0.76        1.71
+                OUT2_NV       MBASE(R)-MBASE(P)     8.43      5.04     12.75               0.94      16        6.92       10.15
+                OUT2_NV     MADAPT(R)-MADAPT(P)     7.64      4.11     12.62               1.00      16        5.87       10.64
+                OUT2_NV MBASEDEV(R)-MBASEDEV(P)     7.96      4.20     12.93               0.94      16        6.65        9.02
+                OUT2_NV          MBASE(P)-T0(P)    11.95      5.59     19.47               0.81      16       10.28       13.56
+                OUT2_NV         MADAPT(P)-T0(P)    12.81      7.44     19.40               0.94      16        9.82       14.37
+                OUT2_NV                T3-T0(P)    12.52      7.22     19.25               0.94      16       12.52       12.52
+                OUT2_NV             MBASE(P)-T3    -0.56     -3.73      2.84               0.31      16       -2.24        1.05
+OUT2_restricted_to_tmot  H8: MADAPT(P)-MBASE(P)     0.44     -1.19      1.98               0.54      26       -0.74        2.41
+OUT2_restricted_to_tmot        H9: MADAPT(P)-T3     0.88     -1.05      3.08               0.58      26       -0.10        1.61
+OUT2_restricted_to_tmot    MBASEDEV(P)-MBASE(P)     0.79      0.03      1.56               0.69      26        0.15        1.25
+OUT2_restricted_to_tmot          MBASEDEV(P)-T3     1.24     -0.82      3.47               0.69      26       -0.07        1.96
+OUT2_restricted_to_tmot       MBASE(R)-MBASE(P)     6.33      3.74      9.29               0.96      26        4.81        7.70
+OUT2_restricted_to_tmot     MADAPT(R)-MADAPT(P)     5.55      3.19      8.63               0.96      26        4.85        6.56
+OUT2_restricted_to_tmot MBASEDEV(R)-MBASEDEV(P)     5.84      3.25      8.99               0.88      26        5.31        6.91
+OUT2_restricted_to_tmot          MBASE(P)-T0(P)     4.47      1.70      7.49               0.58      26        2.88        5.84
+OUT2_restricted_to_tmot         MADAPT(P)-T0(P)     4.91      2.15      7.61               0.62      26        3.92        5.63
+OUT2_restricted_to_tmot                T3-T0(P)     4.02      1.42      6.74               0.62      26        4.02        4.02
+OUT2_restricted_to_tmot             MBASE(P)-T3     0.45     -1.92      2.90               0.54      26       -1.14        1.81
+{
+  "reps": 5,
+  "out2_records": 42261,
+  "runtime_s": 4487,
+  "H8_adaptive_feature": {
+    "diff_pp": 0.13,
+    "ci_pp": [
+      -1.19,
+      1.34
+    ],
+    "share_pubs_better": 0.5,
+    "pass": false
+  },
+  "H9_model_over_adaptive_rule": {
+    "diff_pp": 1.3,
+    "ci_pp": [
+      -0.52,
+      3.4
+    ],
+    "share_pubs_better": 0.6,
+    "pass": false
+  }
+}
