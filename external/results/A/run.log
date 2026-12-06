@@ -1,0 +1,122 @@
+DB II (no China): records=77065 pubs=40 >=50=39; CTCD: records=41977 sources=60 >=50=39
+class shares DB II / CTCD are not printed before the run (pre-registration)
+  A_main_rep0 R fold0 selected=rf_deep t=37s
+  A_main_rep0 R fold1 selected=rf_deep t=72s
+  A_main_rep0 R fold2 selected=rf_deep t=107s
+  A_main_rep0 R fold3 selected=rf_deep t=142s
+  A_main_rep0 R fold4 selected=rf_deep t=177s
+  A_main_rep0 R full selected=rf_deep t=214s
+  A_main_rep0 P fold0 selected=mlp t=252s
+  A_main_rep0 P fold1 selected=et t=286s
+  A_main_rep0 P fold2 selected=hgb_d3 t=312s
+  A_main_rep0 P fold3 selected=lr_C0.01 t=342s
+  A_main_rep0 P fold4 selected=rf t=381s
+  A_main_rep0 P full selected=rf_deep t=422s
+  A_main_rep1 R fold0 selected=rf_deep t=463s
+  A_main_rep1 R fold1 selected=rf_deep t=500s
+  A_main_rep1 R fold2 selected=rf_deep t=534s
+  A_main_rep1 R fold3 selected=rf_deep t=567s
+  A_main_rep1 R fold4 selected=rf_deep t=600s
+  A_main_rep1 R full selected=rf_deep t=640s
+  A_main_rep1 P fold0 selected=rf t=671s
+  A_main_rep1 P fold1 selected=hgb_d3 t=707s
+  A_main_rep1 P fold2 selected=lr_C0.01 t=741s
+  A_main_rep1 P fold3 selected=lr_C0.01 t=772s
+  A_main_rep1 P fold4 selected=hgb_d3 t=807s
+  A_main_rep1 P full selected=lr_C0.01 t=844s
+  A_main_rep2 R fold0 selected=rf_deep t=881s
+  A_main_rep2 R fold1 selected=rf_deep t=915s
+  A_main_rep2 R fold2 selected=rf_deep t=951s
+  A_main_rep2 R fold3 selected=rf_deep t=987s
+  A_main_rep2 R fold4 selected=rf_deep t=1021s
+  A_main_rep2 R full selected=rf_deep t=1060s
+  A_main_rep2 P fold0 selected=lr_C1 t=1093s
+  A_main_rep2 P fold1 selected=lr_C0.01 t=1128s
+  A_main_rep2 P fold2 selected=et t=1161s
+  A_main_rep2 P fold3 selected=rf t=1191s
+  A_main_rep2 P fold4 selected=lr_C0.01 t=1225s
+  A_main_rep2 P full selected=rf_deep t=1263s
+  A_numonly_rep0 R fold0 selected=rf_deep t=1308s
+  A_numonly_rep0 R fold1 selected=rf_deep t=1345s
+  A_numonly_rep0 R fold2 selected=rf_deep t=1382s
+  A_numonly_rep0 R fold3 selected=rf_deep t=1420s
+  A_numonly_rep0 R fold4 selected=rf_deep t=1457s
+  A_numonly_rep0 R full selected=rf_deep t=1495s
+  A_numonly_rep0 P fold0 selected=et t=1535s
+  A_numonly_rep0 P fold1 selected=et t=1571s
+  A_numonly_rep0 P fold2 selected=et t=1600s
+  A_numonly_rep0 P fold3 selected=lr_C0.01 t=1633s
+  A_numonly_rep0 P fold4 selected=et t=1673s
+  A_numonly_rep0 P full selected=lr_C0.01 t=1716s
+                                           set                   pred  source_macro_acc  n_sources     n  pooled_acc  macro_f1  balanced_acc
+                                   A_main_DBII est_R (DB II nested R)            0.5840         39 77065      0.5636    0.5463        0.5391
+                                   A_main_DBII est_P (DB II nested P)            0.4606         39 77065      0.4591    0.4215        0.4214
+                                   A_main_DBII      T0 (DB II nested)            0.4246         39 77065      0.4230    0.1982        0.3333
+                                   A_main_CTCD                  ext_R            0.4801         39 41977      0.4860    0.4338        0.4298
+                                   A_main_CTCD                  ext_P            0.4733         39 41977      0.4778    0.4395        0.4393
+                                   A_main_CTCD                     T0            0.4602         39 41977      0.4979    0.2216        0.3333
+                                   A_desc_CTCD           T2s PMV rule            0.5077         39 41977      0.4910    0.4880        0.5027
+                                   A_desc_CTCD                  ext_P            0.4733         39 41977      0.4778    0.4395        0.4393
+                              A_desc_CTCD_tpma                  ext_P            0.4629         28 26748      0.4524    0.4115        0.4126
+                              A_desc_CTCD_tpma      T3s adaptive rule            0.5649         28 26748      0.5307    0.4664        0.4643
+                              A_desc_CTCD_tpma           T2s PMV rule            0.5239         28 26748      0.4908    0.4893        0.4944
+                A_desc_building_type=classroom                  ext_P            0.4484          5  6903      0.4584    0.3869        0.4224
+      A_desc_building_type=multifamily housing                  ext_P            0.4510         29 19303      0.4624    0.4547        0.4716
+                   A_desc_building_type=office                  ext_P            0.5080         16 15713      0.5059    0.3890        0.3942
+                   A_desc_building_type=others                  ext_P            0.3276          1    58      0.3276    0.3026        0.5838
+                      A_desc_climate=Cold zone                  ext_P            0.4922         15 14878      0.4582    0.4243        0.4364
+A_desc_climate=Hot summer and cold winter zone                  ext_P            0.4882         10 11787      0.5242    0.4769        0.4916
+A_desc_climate=Hot summer and warm winter zone                  ext_P            0.4618          9  9477      0.4646    0.4068        0.4327
+                      A_desc_climate=Mild zone                  ext_P            0.4201          3  1037      0.5712    0.4964        0.5305
+               A_desc_climate=Severe cold zone                  ext_P            0.4200          4  4798      0.4310    0.3816        0.3878
+           A_desc_cooling_type=air conditioned                  ext_P            0.4730         15 13335      0.4787    0.3851        0.3957
+      A_desc_cooling_type=naturally ventilated                  ext_P            0.4662         36 28624      0.4774    0.4536        0.4686
+                                A_numonly_DBII est_R (DB II nested R)            0.5413         39 77065      0.5373    0.5128        0.5073
+                                A_numonly_DBII est_P (DB II nested P)            0.4708         39 77065      0.4721    0.3826        0.4102
+                                A_numonly_DBII      T0 (DB II nested)            0.4246         39 77065      0.4230    0.1982        0.3333
+                                A_numonly_CTCD                  ext_R            0.4741         39 41977      0.4682    0.4363        0.4350
+                                A_numonly_CTCD                  ext_P            0.5051         39 41977      0.5078    0.4833        0.4782
+                                A_numonly_CTCD                     T0            0.4602         39 41977      0.4979    0.2216        0.3333
+                        comparison  diff_pp  ci_lo_pp  ci_hi_pp              set  share_pubs_better  n_pubs
+                H10: est_R - ext_R    10.39      5.56     15.47             main                NaN     NaN
+H11: |est_R-ext_R| - |est_P-ext_P|     9.12      0.21     13.57             main                NaN     NaN
+                     est_P - ext_P    -1.27     -6.14      3.48             main                NaN     NaN
+                   H12: ext_P - T0     1.31     -3.99      7.15             main               0.54    39.0
+                  ext_P - T2s(PMV)    -3.44     -6.36     -0.59      A_desc_CTCD               0.46    39.0
+             ext_P - T3s(adaptive)   -10.20    -13.52     -7.01 A_desc_CTCD_tpma               0.07    28.0
+                H10: est_R - ext_R     6.72      2.19     11.42          numonly                NaN     NaN
+H11: |est_R-ext_R| - |est_P-ext_P|     3.29     -5.25     10.26          numonly                NaN     NaN
+                     est_P - ext_P    -3.43     -8.40      1.64          numonly                NaN     NaN
+                   H12: ext_P - T0     4.49     -1.38     10.69          numonly               0.56    39.0
+{
+  "reps": 3,
+  "dbii_records": 77065,
+  "ctcd_records": 41977,
+  "ext_P_percentile_in_DBII_P_distribution": 0.487,
+  "H10_recordwise_overstates_external": {
+    "diff_pp": 10.39,
+    "ci_pp": [
+      5.56,
+      15.47
+    ],
+    "pass": true
+  },
+  "H11_grouped_closer_to_external": {
+    "diff_pp": 9.12,
+    "ci_pp": [
+      0.21,
+      13.57
+    ],
+    "pass": true
+  },
+  "H12_model_over_T0_external": {
+    "diff_pp": 1.31,
+    "ci_pp": [
+      -3.99,
+      7.15
+    ],
+    "pass": false
+  },
+  "deviations": [],
+  "runtime_s": 1717
+}
